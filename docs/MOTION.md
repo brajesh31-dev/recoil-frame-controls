@@ -243,3 +243,12 @@ The impact marker moves with real encoded byte use and changes to red at overflo
 
 ## Preference Fold
 A folding cel opens only on applied settings; the actual preview grid/guides change, canceled draft never commits.
+
+## Caption Fold
+Actual text height unfolds or retracts, the masking fold vanishes only when expanded, and reduced motion changes immediately.
+
+## Score Balance
+The weighted beam itself tilts with the real normalized weighting; numeric result updates without rounding drift.
+
+## Sheet Pager
+Actual page contents change on directional cel sweep, and previous/next respect true list bounds.
