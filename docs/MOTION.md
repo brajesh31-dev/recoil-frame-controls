@@ -270,3 +270,18 @@ An actual selected bar rises from the plot baseline while removed series disappe
 
 ## Delta Blade
 A direction-sensitive blade travels across the actual signed delta result and reverses for a decrease.
+
+## Anchor Grid
+The independent cel travels to the actual selected anchor in both axes, including rapid reversal.
+
+## Local Vault
+The vault contact effect occurs only after genuine save or restore, with storage errors reported accurately.
+
+## Schema Check
+A validation cel settles only when real schema validity passes; errors block form submission.
+
+## Format Proof
+A directional paper sweep accompanies a real textual representation change.
+
+## Final Impact
+A separate review stroke prepares the seal, confirmation compresses the actual stamp into a multi-ray contact burst, undo retracts, editing invalidates approval.
