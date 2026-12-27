@@ -50,3 +50,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-tag-fan`: read-only array value.
 - `recoil-date-span`: value object from/to/days, settable from/to.
 - `recoil-coin-total`: read-only cents/quantity/tax/total object.
+
+- `recoil-check-sheets`: value array of selected sheet names.
+- `recoil-conversion-swap`: read-only conversion object from/to/input/output.
+- `recoil-page-slide`: value integer page, total integer 1–1000.
