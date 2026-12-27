@@ -39,7 +39,10 @@
     "./recoil-notice-stack": "./controls/recoil-notice-stack.js",
     "./recoil-curl-popover": "./controls/recoil-curl-popover.js",
     "./recoil-rail-sort": "./controls/recoil-rail-sort.js",
-    "./recoil-overdrive-dial": "./controls/recoil-overdrive-dial.js"
+    "./recoil-overdrive-dial": "./controls/recoil-overdrive-dial.js",
+    "./recoil-calendar-leaf": "./controls/recoil-calendar-leaf.js",
+    "./recoil-pigment-mixer": "./controls/recoil-pigment-mixer.js",
+    "./recoil-chip-budget": "./controls/recoil-chip-budget.js"
   },
   "files": [
     "controls",
