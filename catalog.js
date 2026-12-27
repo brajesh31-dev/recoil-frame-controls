@@ -533,5 +533,32 @@ export const ITEMS=[
     "description": "Select an actual two-axis normalized point with pointer or keyboard sliders.",
     "art": "impact-point.webp",
     "tag": "recoil-impact-point"
+  },
+  {
+    "slug": "recoil-selection-cut",
+    "title": "Selection Cut",
+    "category": "Fields",
+    "description": "Transform only an actual selected substring and undo exact edits.",
+    "art": "selection-cut.webp",
+    "tag": "recoil-selection-cut"
+  },
+  {
+    "slug": "recoil-ink-compare",
+    "title": "Ink Compare",
+    "category": "Range",
+    "description": "Reveal a finished original ink cel over its original rough study with a real clip edge.",
+    "art": [
+      "ink-compare-study.webp",
+      "ink-compare-final.webp"
+    ],
+    "tag": "recoil-ink-compare"
+  },
+  {
+    "slug": "recoil-deadline-drum",
+    "title": "Deadline Drum",
+    "category": "Fields",
+    "description": "Calculate a signed civil-day distance between explicit reference and deadline dates.",
+    "art": "deadline-drum.webp",
+    "tag": "recoil-deadline-drum"
   }
 ];
