@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 98; browser and release status are verified separately.
+**98 independent controls** with 99 original embedded WebP assets. See [Actions](https://github.com/brajesh31-dev/recoil-frame-controls/actions) for browser checks and [Releases](https://github.com/brajesh31-dev/recoil-frame-controls/releases) for immutable downloadable artifacts.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -12,7 +12,14 @@ Original anime-action interface controls for real applications: ordinary at rest
 
 ## Quick start
 
-Download one control file from its full demo, import via a module script, then place its custom element in a form. The real native state remains usable with keyboard, touch and pointer. Audio effects are optional and disabled initially.
+Download one control file from its full demo, import via a module script, then place its custom element in a form. The real native state remains usable with keyboard, touch and pointer. Audio effects, where implemented, are optional and disabled initially.
+
+```html
+<script type="module" src="./recoil-comet-latch.js"></script>
+<form><recoil-comet-latch name="enabled"></recoil-comet-latch></form>
+```
+
+Use the form value and native input/change events in application code. Components that expose object or array values serialize them for FormData. The UI never contacts a backend on its own.
 
 ## Components
 
