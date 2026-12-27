@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 51; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 54; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -69,6 +69,9 @@ Download one control file from its full demo, import via a module script, then p
 | Cel Zoom | `@brajesh31-dev/recoil-cel-zoom` |
 | Zone Orbits | `@brajesh31-dev/recoil-zone-orbits` |
 | Palette Chips | `@brajesh31-dev/recoil-palette-chips` |
+| Task Board | `@brajesh31-dev/recoil-task-board` |
+| Report Fan | `@brajesh31-dev/recoil-report-fan` |
+| Parser Braces | `@brajesh31-dev/recoil-parser-braces` |
 
 ## Build and verification
 
