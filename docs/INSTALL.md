@@ -98,4 +98,9 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Frame Snap | `npm i @brajesh31-dev/recoil-frame-snap` |
 | Legend Ink | `npm i @brajesh31-dev/recoil-legend-ink` |
 | Delta Blade | `npm i @brajesh31-dev/recoil-delta-blade` |
+| Anchor Grid | `npm i @brajesh31-dev/recoil-anchor-grid` |
+| Local Vault | `npm i @brajesh31-dev/recoil-local-vault` |
+| Schema Check | `npm i @brajesh31-dev/recoil-schema-check` |
+| Format Proof | `npm i @brajesh31-dev/recoil-format-proof` |
+| Final Impact | `npm i @brajesh31-dev/recoil-final-impact` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
