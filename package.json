@@ -81,7 +81,10 @@
     "./recoil-deadline-drum": "./controls/recoil-deadline-drum.js",
     "./recoil-type-alignment": "./controls/recoil-type-alignment.js",
     "./recoil-cel-transfer": "./controls/recoil-cel-transfer.js",
-    "./recoil-lap-clock": "./controls/recoil-lap-clock.js"
+    "./recoil-lap-clock": "./controls/recoil-lap-clock.js",
+    "./recoil-format-reel": "./controls/recoil-format-reel.js",
+    "./recoil-mode-shutter": "./controls/recoil-mode-shutter.js",
+    "./recoil-frame-validation": "./controls/recoil-frame-validation.js"
   },
   "files": [
     "controls",
