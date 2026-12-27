@@ -14,3 +14,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-ribbon-toast`: message string, value boolean.
 - `recoil-aura-tip`: message string, read-only open value.
 - `recoil-crater-intake`: read-only array of selected file metadata.
+
+- `recoil-command-cut`: string value, local command state.
+- `recoil-signal-aura`: value ready/listening/thinking/working/asking/done/stuck.
+- `recoil-fold-select`: value pencil/ink/color.
