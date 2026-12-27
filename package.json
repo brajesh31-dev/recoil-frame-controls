@@ -60,7 +60,10 @@
     "./recoil-bookmark-pennants": "./controls/recoil-bookmark-pennants.js",
     "./recoil-cel-zoom": "./controls/recoil-cel-zoom.js",
     "./recoil-zone-orbits": "./controls/recoil-zone-orbits.js",
-    "./recoil-palette-chips": "./controls/recoil-palette-chips.js"
+    "./recoil-palette-chips": "./controls/recoil-palette-chips.js",
+    "./recoil-task-board": "./controls/recoil-task-board.js",
+    "./recoil-report-fan": "./controls/recoil-report-fan.js",
+    "./recoil-parser-braces": "./controls/recoil-parser-braces.js"
   },
   "files": [
     "controls",
