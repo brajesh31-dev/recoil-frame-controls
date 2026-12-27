@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 39; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 42; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -57,6 +57,9 @@ Download one control file from its full demo, import via a module script, then p
 | Tag Fan | `@brajesh31-dev/recoil-tag-fan` |
 | Date Span | `@brajesh31-dev/recoil-date-span` |
 | Coin Total | `@brajesh31-dev/recoil-coin-total` |
+| Check Sheets | `@brajesh31-dev/recoil-check-sheets` |
+| Conversion Swap | `@brajesh31-dev/recoil-conversion-swap` |
+| Page Slide | `@brajesh31-dev/recoil-page-slide` |
 
 ## Build and verification
 
