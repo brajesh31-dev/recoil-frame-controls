@@ -66,3 +66,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-cel-zoom`: value object zoom/x/y.
 - `recoil-zone-orbits`: read-only utc/zone/local object.
 - `recoil-palette-chips`: value selected/color/colors object.
+
+- `recoil-task-board`: read-only array of task objects.
+- `recoil-report-fan`: rows array, content text, value last downloaded filename.
+- `recoil-parser-braces`: source string setter, read-only serialized value or null, valid boolean.
