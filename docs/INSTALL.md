@@ -65,4 +65,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Capacity Cels | `npm i @brajesh31-dev/recoil-capacity-cels` |
 | Share Seam | `npm i @brajesh31-dev/recoil-share-seam` |
 | Graph Impacts | `npm i @brajesh31-dev/recoil-graph-impacts` |
+| Crop Cel | `npm i @brajesh31-dev/recoil-crop-cel` |
+| Time Track | `npm i @brajesh31-dev/recoil-time-track` |
+| CSV Frames | `npm i @brajesh31-dev/recoil-csv-frames` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
