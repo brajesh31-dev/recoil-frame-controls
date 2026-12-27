@@ -53,4 +53,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Reading Brush | `npm i @brajesh31-dev/recoil-reading-brush` |
 | Type Scale | `npm i @brajesh31-dev/recoil-type-scale` |
 | Bookmark Pennants | `npm i @brajesh31-dev/recoil-bookmark-pennants` |
+| Cel Zoom | `npm i @brajesh31-dev/recoil-cel-zoom` |
+| Zone Orbits | `npm i @brajesh31-dev/recoil-zone-orbits` |
+| Palette Chips | `npm i @brajesh31-dev/recoil-palette-chips` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
