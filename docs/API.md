@@ -6,3 +6,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-orbit-radio`: value ember/tide/void.
 
 - `recoil-ink-field`: string value; maxlength, disabled, required.
+
+- `recoil-backdraft-tabs`: value sketch/ink/finish.
+- `recoil-dust-progress`: value 0–100, visualPosition.
+- `recoil-spark-rating`: value 0–5.
