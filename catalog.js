@@ -436,5 +436,29 @@ export const ITEMS=[
     "art": "parser-braces.webp",
     "tag": "recoil-parser-braces",
     "version": 2
+  },
+  {
+    "slug": "recoil-history-cels",
+    "title": "History Cels",
+    "category": "Data",
+    "description": "Explicit local text snapshots, undo/redo and branch invalidation.",
+    "art": "history-cels.webp",
+    "tag": "recoil-history-cels"
+  },
+  {
+    "slug": "recoil-query-ribbons",
+    "title": "Query Ribbons",
+    "category": "Fields",
+    "description": "Encode a local path and query without navigating or sending data.",
+    "art": "query-ribbons.webp",
+    "tag": "recoil-query-ribbons"
+  },
+  {
+    "slug": "recoil-practice-shield",
+    "title": "Practice Shield",
+    "category": "Fields",
+    "description": "Five illustrative character rules for fixed sample phrases, not real credentials or security assurance.",
+    "art": "practice-shield.webp",
+    "tag": "recoil-practice-shield"
   }
 ];
