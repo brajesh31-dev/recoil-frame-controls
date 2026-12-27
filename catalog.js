@@ -120,5 +120,29 @@ export const ITEMS=[
     "description": "Real accessible listbox with native keyboard actions, focus-safe dismissal and folding seam.",
     "art": "select-fold.webp",
     "tag": "recoil-fold-select"
+  },
+  {
+    "slug": "recoil-liquid-refresh",
+    "title": "Liquid Refresh",
+    "category": "Actions",
+    "description": "Real pull threshold, button alternative, async caller refresh callback and cancellation.",
+    "art": "refresh-liquid.webp",
+    "tag": "recoil-liquid-refresh"
+  },
+  {
+    "slug": "recoil-wind-deck",
+    "title": "Wind Deck",
+    "category": "Navigation",
+    "description": "Actual four-page selected deck, reversible direct drag and button alternatives.",
+    "art": "deck-wind.webp",
+    "tag": "recoil-wind-deck"
+  },
+  {
+    "slug": "recoil-echo-stepper",
+    "title": "Echo Stepper",
+    "category": "Fields",
+    "description": "Bounded native number and real plus/minus quantity transitions with directional digit roll.",
+    "art": "stepper-echo.webp",
+    "tag": "recoil-echo-stepper"
   }
 ];
