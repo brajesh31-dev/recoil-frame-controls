@@ -108,3 +108,12 @@ Endpoint changes expand the original joined date ribbon in the corresponding dir
 
 ## Coin Total
 A distinct coin stack rises only after the actual input commits, with cent-based total and separately visible tax and subtotal.
+
+## Check Sheets
+Checking actual sheets drives the native parent and original offset card accent. Removing a selection reverses the paper stack direction; no false selection.
+
+## Conversion Swap
+The unit swap moves the opposing color bands only after swapping and calculating actual numeric values. Editing native input updates result independently.
+
+## Page Slide
+The displayed actual page slides and bends in the direction of index change, with independent stacked page art. Boundary buttons disable accurately.
