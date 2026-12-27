@@ -90,3 +90,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-selection-cut`: current text value; selected range is native.
 - `recoil-ink-compare`: reveal setter and numeric value 0–100.
 - `recoil-deadline-drum`: reference,deadline,days or null.
+
+- `recoil-type-alignment`: left,center,right,justify.
+- `recoil-cel-transfer`: ordered active layer array.
+- `recoil-lap-clock`: value elapsed ms,laps,running.
