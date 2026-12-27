@@ -135,7 +135,8 @@ export const ITEMS=[
     "category": "Navigation",
     "description": "Actual four-page selected deck, reversible direct drag and button alternatives.",
     "art": "deck-wind.webp",
-    "tag": "recoil-wind-deck"
+    "tag": "recoil-wind-deck",
+    "version": 2
   },
   {
     "slug": "recoil-echo-stepper",
@@ -144,5 +145,29 @@ export const ITEMS=[
     "description": "Bounded native number and real plus/minus quantity transitions with directional digit roll.",
     "art": "stepper-echo.webp",
     "tag": "recoil-echo-stepper"
+  },
+  {
+    "slug": "recoil-flash-copy",
+    "title": "Flash Copy",
+    "category": "Actions",
+    "description": "Actual copy with success-only contact flash and manual fallback.",
+    "art": "copy-flash.webp",
+    "tag": "recoil-flash-copy"
+  },
+  {
+    "slug": "recoil-fan-accordion",
+    "title": "Fan Accordion",
+    "category": "Navigation",
+    "description": "Genuine exclusive disclosure with native buttons and independently folding content.",
+    "art": "accordion-fan.webp",
+    "tag": "recoil-fan-accordion"
+  },
+  {
+    "slug": "recoil-afterimage-segments",
+    "title": "Afterimage Segments",
+    "category": "Switches",
+    "description": "Three native rendering mode choices with stepped directional afterimages and actual form selection.",
+    "art": "segment-afterimage.webp",
+    "tag": "recoil-afterimage-segments"
   }
 ];
