@@ -118,3 +118,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-mirror-cel`: rotation 0–270 and mirrored flag.
 - `recoil-repeat-date`: reference,weekday,next,days or null.
 - `recoil-alpha-ink`: base,ink,opacity,result.
+
+- `recoil-frame-snap`: raw,step,snapped.
+- `recoil-legend-ink`: visible ordered series,total.
+- `recoil-delta-blade`: base,current,delta,percent or null.
