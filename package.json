@@ -99,7 +99,10 @@
     "./recoil-sheet-pager": "./controls/recoil-sheet-pager.js",
     "./recoil-mirror-cel": "./controls/recoil-mirror-cel.js",
     "./recoil-repeat-date": "./controls/recoil-repeat-date.js",
-    "./recoil-alpha-ink": "./controls/recoil-alpha-ink.js"
+    "./recoil-alpha-ink": "./controls/recoil-alpha-ink.js",
+    "./recoil-frame-snap": "./controls/recoil-frame-snap.js",
+    "./recoil-legend-ink": "./controls/recoil-legend-ink.js",
+    "./recoil-delta-blade": "./controls/recoil-delta-blade.js"
   },
   "files": [
     "controls",
