@@ -84,7 +84,10 @@
     "./recoil-lap-clock": "./controls/recoil-lap-clock.js",
     "./recoil-format-reel": "./controls/recoil-format-reel.js",
     "./recoil-mode-shutter": "./controls/recoil-mode-shutter.js",
-    "./recoil-frame-validation": "./controls/recoil-frame-validation.js"
+    "./recoil-frame-validation": "./controls/recoil-frame-validation.js",
+    "./recoil-panel-seam": "./controls/recoil-panel-seam.js",
+    "./recoil-ratio-gear": "./controls/recoil-ratio-gear.js",
+    "./recoil-word-seeker": "./controls/recoil-word-seeker.js"
   },
   "files": [
     "controls",
