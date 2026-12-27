@@ -216,3 +216,12 @@ A physical shutter moves across exactly three gated bays in both directions, pre
 
 ## Frame Validation
 A validation seal compresses onto the real snapshot only when both fields pass; editing unlocks immediately.
+
+## Panel Seam
+The real separator is directly draggable; both region widths change immediately, gesture cancel restores.
+
+## Ratio Gear
+An interlocking gear cel reacts to actual integer ratio recomputation; invalid values produce no success.
+
+## Word Seeker
+A directional scanning ribbon follows the true current match, forward and reverse with wrapping.
