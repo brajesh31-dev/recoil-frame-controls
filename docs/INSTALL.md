@@ -35,4 +35,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Curl Popover | `npm i @brajesh31-dev/recoil-curl-popover` |
 | Rail Sort | `npm i @brajesh31-dev/recoil-rail-sort` |
 | Overdrive Dial | `npm i @brajesh31-dev/recoil-overdrive-dial` |
+| Calendar Leaf | `npm i @brajesh31-dev/recoil-calendar-leaf` |
+| Pigment Mixer | `npm i @brajesh31-dev/recoil-pigment-mixer` |
+| Chip Budget | `npm i @brajesh31-dev/recoil-chip-budget` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
