@@ -34,3 +34,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-charge-hold`: read-only boolean value, progress 0–1.
 - `recoil-pulse-rating`: value 1–5.
 - `recoil-notice-stack`: read-only array value, unread number.
+
+- `recoil-curl-popover`: value ink/tone/paper.
+- `recoil-rail-sort`: read-only array value.
+- `recoil-overdrive-dial`: value 0–100.
