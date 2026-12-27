@@ -33,7 +33,10 @@
     "./recoil-afterimage-segments": "./controls/recoil-afterimage-segments.js",
     "./recoil-comet-composer": "./controls/recoil-comet-composer.js",
     "./recoil-quad-practice": "./controls/recoil-quad-practice.js",
-    "./recoil-review-stamp": "./controls/recoil-review-stamp.js"
+    "./recoil-review-stamp": "./controls/recoil-review-stamp.js",
+    "./recoil-charge-hold": "./controls/recoil-charge-hold.js",
+    "./recoil-pulse-rating": "./controls/recoil-pulse-rating.js",
+    "./recoil-notice-stack": "./controls/recoil-notice-stack.js"
   },
   "files": [
     "controls",
