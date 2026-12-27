@@ -12,7 +12,10 @@
   "exports": {
     "./recoil-comet-latch": "./controls/recoil-comet-latch.js",
     "./recoil-strike-plate": "./controls/recoil-strike-plate.js",
-    "./recoil-drift-rail": "./controls/recoil-drift-rail.js"
+    "./recoil-drift-rail": "./controls/recoil-drift-rail.js",
+    "./recoil-feather-check": "./controls/recoil-feather-check.js",
+    "./recoil-orbit-radio": "./controls/recoil-orbit-radio.js",
+    "./recoil-ink-field": "./controls/recoil-ink-field.js"
   },
   "files": [
     "controls",
