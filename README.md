@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 72; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 75; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -90,6 +90,9 @@ Download one control file from its full demo, import via a module script, then p
 | Type Alignment | `@brajesh31-dev/recoil-type-alignment` |
 | Cel Transfer | `@brajesh31-dev/recoil-cel-transfer` |
 | Lap Clock | `@brajesh31-dev/recoil-lap-clock` |
+| Format Reel | `@brajesh31-dev/recoil-format-reel` |
+| Mode Shutter | `@brajesh31-dev/recoil-mode-shutter` |
+| Frame Validation | `@brajesh31-dev/recoil-frame-validation` |
 
 ## Build and verification
 
