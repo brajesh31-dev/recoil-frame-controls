@@ -339,5 +339,29 @@ export const ITEMS=[
     "description": "Actual bounded page index with native direct entry, previous and next buttons.",
     "art": "page-slides.webp",
     "tag": "recoil-page-slide"
+  },
+  {
+    "slug": "recoil-step-impact",
+    "title": "Step Impact",
+    "category": "Navigation",
+    "description": "Three genuine prerequisite-aware workflow steps with complete, back, next, and invalidation of downstream state.",
+    "art": "step-impact.webp",
+    "tag": "recoil-step-impact"
+  },
+  {
+    "slug": "recoil-email-fold",
+    "title": "Email Fold",
+    "category": "Fields",
+    "description": "Native local email-format validation and real form validity; no sending.",
+    "art": "envelope-fold.webp",
+    "tag": "recoil-email-fold"
+  },
+  {
+    "slug": "recoil-weekly-petals",
+    "title": "Weekly Petals",
+    "category": "Fields",
+    "description": "Native weekday checkboxes with exact local recurrence mask and weekday/weekend/clear alternatives.",
+    "art": "weekly-petals.webp",
+    "tag": "recoil-weekly-petals"
   }
 ];
