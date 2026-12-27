@@ -29,4 +29,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Comet Composer | `npm i @brajesh31-dev/recoil-comet-composer` |
 | Quad Practice | `npm i @brajesh31-dev/recoil-quad-practice` |
 | Review Stamp | `npm i @brajesh31-dev/recoil-review-stamp` |
+| Charge Hold | `npm i @brajesh31-dev/recoil-charge-hold` |
+| Pulse Rating | `npm i @brajesh31-dev/recoil-pulse-rating` |
+| Notice Stack | `npm i @brajesh31-dev/recoil-notice-stack` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
