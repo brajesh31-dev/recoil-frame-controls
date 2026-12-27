@@ -54,3 +54,12 @@ Panel opens as a real folding paper surface and previous panel closes faster. In
 
 ## Afterimage Segments
 Selection indicator physically travels from current visible position and steps across directional echoes before braking into the chosen native radio. Reversals cancel in flight.
+
+## Comet Composer
+A real local delivery sends an original folded paper comet across the changed message; Undo travels in the opposite direction.
+
+## Quad Practice
+Only the affected cell compresses and rebounds as an actual digit changes. Completing four local practice digits produces the original four-part effect; deletion reverses cell motion.
+
+## Review Stamp
+The original stamp appears only after a real explicit dialog confirmation. Revoke contracts the mark and restores pending state; cancel produces no approval effect.
