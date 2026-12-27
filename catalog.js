@@ -291,5 +291,29 @@ export const ITEMS=[
     "description": "Two native bounded endpoints with real ordered interval and linked visual span.",
     "art": "range-plumes.webp",
     "tag": "recoil-range-plumes"
+  },
+  {
+    "slug": "recoil-tag-fan",
+    "title": "Tag Fan",
+    "category": "Fields",
+    "description": "Real unique local tags, case-insensitive duplicate guard, five cap, remove and undo.",
+    "art": "tag-fan.webp",
+    "tag": "recoil-tag-fan"
+  },
+  {
+    "slug": "recoil-date-span",
+    "title": "Date Span",
+    "category": "Fields",
+    "description": "Native inclusive civil date range with ordered endpoints and accurate day count.",
+    "art": "date-span-ribbon.webp",
+    "tag": "recoil-date-span"
+  },
+  {
+    "slug": "recoil-coin-total",
+    "title": "Coin Total",
+    "category": "Data",
+    "description": "Real cent-accurate local unit price, quantity, tax and total calculator; no payment.",
+    "art": "coin-slope.webp",
+    "tag": "recoil-coin-total"
   }
 ];
