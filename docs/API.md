@@ -74,3 +74,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-history-cels`: value committed text, index and frameCount.
 - `recoil-query-ribbons`: read-only encoded local path and query.
 - `recoil-practice-shield`: read-only sample character-rule count; no phrase submitted.
+
+- `recoil-capacity-cels`: selected ordered array, capacity three.
+- `recoil-share-seam`: share setter, value with a and b percentages.
+- `recoil-graph-impacts`: array of four bounded integers, 0–100.
