@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 87; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 90; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -105,6 +105,9 @@ Download one control file from its full demo, import via a module script, then p
 | Caption Fold | `@brajesh31-dev/recoil-caption-fold` |
 | Score Balance | `@brajesh31-dev/recoil-score-balance` |
 | Sheet Pager | `@brajesh31-dev/recoil-sheet-pager` |
+| Mirror Cel | `@brajesh31-dev/recoil-mirror-cel` |
+| Repeat Date | `@brajesh31-dev/recoil-repeat-date` |
+| Alpha Ink | `@brajesh31-dev/recoil-alpha-ink` |
 
 ## Build and verification
 
