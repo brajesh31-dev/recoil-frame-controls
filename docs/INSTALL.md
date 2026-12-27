@@ -44,4 +44,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Tag Fan | `npm i @brajesh31-dev/recoil-tag-fan` |
 | Date Span | `npm i @brajesh31-dev/recoil-date-span` |
 | Coin Total | `npm i @brajesh31-dev/recoil-coin-total` |
+| Check Sheets | `npm i @brajesh31-dev/recoil-check-sheets` |
+| Conversion Swap | `npm i @brajesh31-dev/recoil-conversion-swap` |
+| Page Slide | `npm i @brajesh31-dev/recoil-page-slide` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
