@@ -94,3 +94,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-type-alignment`: left,center,right,justify.
 - `recoil-cel-transfer`: ordered active layer array.
 - `recoil-lap-clock`: value elapsed ms,laps,running.
+
+- `recoil-format-reel`: amount,locale,display,formatted or null.
+- `recoil-mode-shutter`: rest,auto,active.
+- `recoil-frame-validation`: confirmed name and frames or null.
