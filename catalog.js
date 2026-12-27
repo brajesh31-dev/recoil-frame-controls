@@ -224,7 +224,8 @@ export const ITEMS=[
     "category": "Navigation",
     "description": "Real anchored swatch choices, native focus, Escape and outside focus dismissal.",
     "art": "popover-curl.webp",
-    "tag": "recoil-curl-popover"
+    "tag": "recoil-curl-popover",
+    "version": 2
   },
   {
     "slug": "recoil-rail-sort",
@@ -241,5 +242,29 @@ export const ITEMS=[
     "description": "Native bounded 0\u2013100 range with genuine pointer angle rotation and keyboard access.",
     "art": "overdrive-arc.webp",
     "tag": "recoil-overdrive-dial"
+  },
+  {
+    "slug": "recoil-calendar-leaf",
+    "title": "Calendar Leaf",
+    "category": "Fields",
+    "description": "Real bounded native date selection with civil-day next/previous and calendar leaf animation.",
+    "art": "calendar-leaf.webp",
+    "tag": "recoil-calendar-leaf"
+  },
+  {
+    "slug": "recoil-pigment-mixer",
+    "title": "Pigment Mixer",
+    "category": "Fields",
+    "description": "Three actual HSL controls convert to hex and calculate black/white WCAG contrast.",
+    "art": "pigment-shards.webp",
+    "tag": "recoil-pigment-mixer"
+  },
+  {
+    "slug": "recoil-chip-budget",
+    "title": "Chip Budget",
+    "category": "Data",
+    "description": "Six conserved units allocated between three categories with bounded native controls.",
+    "art": "allocation-chips.webp",
+    "tag": "recoil-chip-budget"
   }
 ];
