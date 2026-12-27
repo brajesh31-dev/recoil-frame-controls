@@ -18,7 +18,10 @@
     "./recoil-ink-field": "./controls/recoil-ink-field.js",
     "./recoil-backdraft-tabs": "./controls/recoil-backdraft-tabs.js",
     "./recoil-dust-progress": "./controls/recoil-dust-progress.js",
-    "./recoil-spark-rating": "./controls/recoil-spark-rating.js"
+    "./recoil-spark-rating": "./controls/recoil-spark-rating.js",
+    "./recoil-ribbon-toast": "./controls/recoil-ribbon-toast.js",
+    "./recoil-aura-tip": "./controls/recoil-aura-tip.js",
+    "./recoil-crater-intake": "./controls/recoil-crater-intake.js"
   },
   "files": [
     "controls",
