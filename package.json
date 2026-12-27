@@ -51,7 +51,10 @@
     "./recoil-coin-total": "./controls/recoil-coin-total.js",
     "./recoil-check-sheets": "./controls/recoil-check-sheets.js",
     "./recoil-conversion-swap": "./controls/recoil-conversion-swap.js",
-    "./recoil-page-slide": "./controls/recoil-page-slide.js"
+    "./recoil-page-slide": "./controls/recoil-page-slide.js",
+    "./recoil-step-impact": "./controls/recoil-step-impact.js",
+    "./recoil-email-fold": "./controls/recoil-email-fold.js",
+    "./recoil-weekly-petals": "./controls/recoil-weekly-petals.js"
   },
   "files": [
     "controls",
