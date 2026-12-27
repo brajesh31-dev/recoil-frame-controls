@@ -46,3 +46,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-interval-timer`: duration seconds 1–120, read-only timer state object.
 - `recoil-index-filter`: read-only selected ID value and filtered matches.
 - `recoil-range-plumes`: value array lower and upper integers 0–100.
+
+- `recoil-tag-fan`: read-only array value.
+- `recoil-date-span`: value object from/to/days, settable from/to.
+- `recoil-coin-total`: read-only cents/quantity/tax/total object.
