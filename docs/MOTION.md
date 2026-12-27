@@ -144,3 +144,12 @@ The original three-clock arc rotates once when an actual reference or zone chang
 
 ## Palette Chips
 The affected real swatch rebounds on selection or a committed edit, with original chip silhouettes. Actual colors and selected index remain form values.
+
+## Task Board
+Actual task completion and additions animate a distinct sticky-note board accent; state and exact undo survive changes, with bounded four tasks.
+
+## Report Fan
+An original downward paper fan animates when a real browser download is initiated; file bytes derive from actual selected format and data.
+
+## Parser Braces
+An original matching-braces accent contracts only after valid parsing or formatting. Invalid text never emits success and native form validity reports failure.
