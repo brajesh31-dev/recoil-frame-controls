@@ -90,7 +90,10 @@
     "./recoil-word-seeker": "./controls/recoil-word-seeker.js",
     "./recoil-slug-press": "./controls/recoil-slug-press.js",
     "./recoil-month-wheel": "./controls/recoil-month-wheel.js",
-    "./recoil-column-fold": "./controls/recoil-column-fold.js"
+    "./recoil-column-fold": "./controls/recoil-column-fold.js",
+    "./recoil-aspect-lock": "./controls/recoil-aspect-lock.js",
+    "./recoil-byte-gauge": "./controls/recoil-byte-gauge.js",
+    "./recoil-preference-fold": "./controls/recoil-preference-fold.js"
   },
   "files": [
     "controls",
