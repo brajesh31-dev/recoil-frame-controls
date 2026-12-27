@@ -162,3 +162,12 @@ A diagonal ribbon feeds through the bounded spool when real encoded query change
 
 ## Practice Shield
 Only the plates whose actual rule changes rise or retract with staggered reversible motion.
+
+## Capacity Cels
+Actual selected film cels snap into or out of the three constrained slots; unchecked choices are disabled only while full.
+
+## Share Seam
+A physical split seam moves with the actual native slider, retracting in either direction; both portions remain conserved.
+
+## Graph Impacts
+Actual bar height stretches and settles with separately authored impact cap, reverses on decreasing data, and remains static during reduced motion.
