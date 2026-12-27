@@ -1,0 +1,5 @@
+node_modules/
+local-archives/
+_site/
+test-results/
+*.log
