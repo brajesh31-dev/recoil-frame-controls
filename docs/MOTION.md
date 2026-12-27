@@ -189,3 +189,12 @@ A keyed impact cel reacts to genuine captured input; no capture outside the expl
 
 ## Impact Point
 The impact reticle is the real moving point, tracks pointer immediately in both axes and restores on gesture cancellation.
+
+## Selection Cut
+The cutting cel sweeps only on a real edit or undo; native selected highlight retains precise text ownership.
+
+## Ink Compare
+Two independently authored but aligned animation cels share a direct drag-reveal blade; exact reverse clipping follows the native range.
+
+## Deadline Drum
+A signed digit drum rolls forward or backward when actual day difference changes, with leap-day handling.
