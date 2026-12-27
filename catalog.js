@@ -71,5 +71,29 @@ export const ITEMS=[
     "description": "Five real native star choices with ordered independent contact glints and clear/reverse.",
     "art": "star-glint.webp",
     "tag": "recoil-spark-rating"
+  },
+  {
+    "slug": "recoil-ribbon-toast",
+    "title": "Ribbon Toast",
+    "category": "Messages",
+    "description": "A real caller-provided local notice with swooping ribbon, dismiss and Undo.",
+    "art": "notice-ribbon.webp",
+    "tag": "recoil-ribbon-toast"
+  },
+  {
+    "slug": "recoil-aura-tip",
+    "title": "Aura Tip",
+    "category": "Messages",
+    "description": "Actual tooltip with hover, focus, touch and Escape, opening bubble and original accent ring.",
+    "art": "tip-aura.webp",
+    "tag": "recoil-aura-tip"
+  },
+  {
+    "slug": "recoil-crater-intake",
+    "title": "Crater Intake",
+    "category": "Fields",
+    "description": "Native local file intake or drop, size/duplicate/capacity checks, removal, no upload.",
+    "art": "file-crater.webp",
+    "tag": "recoil-crater-intake"
   }
 ];
