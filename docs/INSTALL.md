@@ -59,4 +59,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Task Board | `npm i @brajesh31-dev/recoil-task-board` |
 | Report Fan | `npm i @brajesh31-dev/recoil-report-fan` |
 | Parser Braces | `npm i @brajesh31-dev/recoil-parser-braces` |
+| History Cels | `npm i @brajesh31-dev/recoil-history-cels` |
+| Query Ribbons | `npm i @brajesh31-dev/recoil-query-ribbons` |
+| Practice Shield | `npm i @brajesh31-dev/recoil-practice-shield` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
