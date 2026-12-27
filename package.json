@@ -30,7 +30,10 @@
     "./recoil-echo-stepper": "./controls/recoil-echo-stepper.js",
     "./recoil-flash-copy": "./controls/recoil-flash-copy.js",
     "./recoil-fan-accordion": "./controls/recoil-fan-accordion.js",
-    "./recoil-afterimage-segments": "./controls/recoil-afterimage-segments.js"
+    "./recoil-afterimage-segments": "./controls/recoil-afterimage-segments.js",
+    "./recoil-comet-composer": "./controls/recoil-comet-composer.js",
+    "./recoil-quad-practice": "./controls/recoil-quad-practice.js",
+    "./recoil-review-stamp": "./controls/recoil-review-stamp.js"
   },
   "files": [
     "controls",
