@@ -47,4 +47,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Check Sheets | `npm i @brajesh31-dev/recoil-check-sheets` |
 | Conversion Swap | `npm i @brajesh31-dev/recoil-conversion-swap` |
 | Page Slide | `npm i @brajesh31-dev/recoil-page-slide` |
+| Step Impact | `npm i @brajesh31-dev/recoil-step-impact` |
+| Email Fold | `npm i @brajesh31-dev/recoil-email-fold` |
+| Weekly Petals | `npm i @brajesh31-dev/recoil-weekly-petals` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
