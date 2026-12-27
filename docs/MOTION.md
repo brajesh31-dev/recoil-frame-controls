@@ -198,3 +198,12 @@ Two independently authored but aligned animation cels share a direct drag-reveal
 
 ## Deadline Drum
 A signed digit drum rolls forward or backward when actual day difference changes, with leap-day handling.
+
+## Type Alignment
+A directional line smear follows actual CSS text alignment; reversal and keyboard choice use the same state.
+
+## Cel Transfer
+A physical cel crosses the gap in the actual movement direction, focus remains on moved row.
+
+## Lap Clock
+The counter runs from actual elapsed time, and the separate impact plate flashes only on real lap capture.
