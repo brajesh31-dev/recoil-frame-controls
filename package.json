@@ -54,7 +54,10 @@
     "./recoil-page-slide": "./controls/recoil-page-slide.js",
     "./recoil-step-impact": "./controls/recoil-step-impact.js",
     "./recoil-email-fold": "./controls/recoil-email-fold.js",
-    "./recoil-weekly-petals": "./controls/recoil-weekly-petals.js"
+    "./recoil-weekly-petals": "./controls/recoil-weekly-petals.js",
+    "./recoil-reading-brush": "./controls/recoil-reading-brush.js",
+    "./recoil-type-scale": "./controls/recoil-type-scale.js",
+    "./recoil-bookmark-pennants": "./controls/recoil-bookmark-pennants.js"
   },
   "files": [
     "controls",
