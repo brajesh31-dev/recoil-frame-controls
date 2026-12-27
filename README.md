@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 93; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 98; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -111,6 +111,11 @@ Download one control file from its full demo, import via a module script, then p
 | Frame Snap | `@brajesh31-dev/recoil-frame-snap` |
 | Legend Ink | `@brajesh31-dev/recoil-legend-ink` |
 | Delta Blade | `@brajesh31-dev/recoil-delta-blade` |
+| Anchor Grid | `@brajesh31-dev/recoil-anchor-grid` |
+| Local Vault | `@brajesh31-dev/recoil-local-vault` |
+| Schema Check | `@brajesh31-dev/recoil-schema-check` |
+| Format Proof | `@brajesh31-dev/recoil-format-proof` |
+| Final Impact | `@brajesh31-dev/recoil-final-impact` |
 
 ## Build and verification
 
