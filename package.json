@@ -78,7 +78,10 @@
     "./recoil-impact-point": "./controls/recoil-impact-point.js",
     "./recoil-selection-cut": "./controls/recoil-selection-cut.js",
     "./recoil-ink-compare": "./controls/recoil-ink-compare.js",
-    "./recoil-deadline-drum": "./controls/recoil-deadline-drum.js"
+    "./recoil-deadline-drum": "./controls/recoil-deadline-drum.js",
+    "./recoil-type-alignment": "./controls/recoil-type-alignment.js",
+    "./recoil-cel-transfer": "./controls/recoil-cel-transfer.js",
+    "./recoil-lap-clock": "./controls/recoil-lap-clock.js"
   },
   "files": [
     "controls",
