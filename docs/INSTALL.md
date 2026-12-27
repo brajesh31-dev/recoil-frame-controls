@@ -83,4 +83,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Panel Seam | `npm i @brajesh31-dev/recoil-panel-seam` |
 | Ratio Gear | `npm i @brajesh31-dev/recoil-ratio-gear` |
 | Word Seeker | `npm i @brajesh31-dev/recoil-word-seeker` |
+| Slug Press | `npm i @brajesh31-dev/recoil-slug-press` |
+| Month Wheel | `npm i @brajesh31-dev/recoil-month-wheel` |
+| Column Fold | `npm i @brajesh31-dev/recoil-column-fold` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
