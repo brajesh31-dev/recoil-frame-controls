@@ -36,7 +36,10 @@
     "./recoil-review-stamp": "./controls/recoil-review-stamp.js",
     "./recoil-charge-hold": "./controls/recoil-charge-hold.js",
     "./recoil-pulse-rating": "./controls/recoil-pulse-rating.js",
-    "./recoil-notice-stack": "./controls/recoil-notice-stack.js"
+    "./recoil-notice-stack": "./controls/recoil-notice-stack.js",
+    "./recoil-curl-popover": "./controls/recoil-curl-popover.js",
+    "./recoil-rail-sort": "./controls/recoil-rail-sort.js",
+    "./recoil-overdrive-dial": "./controls/recoil-overdrive-dial.js"
   },
   "files": [
     "controls",
