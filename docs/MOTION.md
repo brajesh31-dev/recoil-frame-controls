@@ -27,3 +27,12 @@ Bubble rises from its own help button with a fast squash and follow-through; clo
 
 ## Crater Intake
 Actual accepted local file produces a drop/floor-contact with independent ground slab artwork. Rejected file triggers text error only, not a success hit.
+
+## Command Cut
+Local command menu opens on actual action, and execution sweeps a hand-authored cut over the changed text; Undo reverses the direction.
+
+## Signal Aura
+Each actual state selects a distinct badge glyph, palette, contact timing and aura rotation; no perpetual fake work.
+
+## Fold Select
+Original seam blade and actual menu fan unfold as the real listbox opens; close folds back with directional artwork, focus rules remain correct.
