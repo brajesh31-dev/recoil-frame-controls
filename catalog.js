@@ -169,5 +169,29 @@ export const ITEMS=[
     "description": "Three native rendering mode choices with stepped directional afterimages and actual form selection.",
     "art": "segment-afterimage.webp",
     "tag": "recoil-afterimage-segments"
+  },
+  {
+    "slug": "recoil-comet-composer",
+    "title": "Comet Composer",
+    "category": "Fields",
+    "description": "Local-only text draft delivery with native textarea, keyboard alternative and reversible message history.",
+    "art": "composer-comet.webp",
+    "tag": "recoil-comet-composer"
+  },
+  {
+    "slug": "recoil-quad-practice",
+    "title": "Quad Practice",
+    "category": "Fields",
+    "description": "Four-digit local practice entry with individual contact cels, sanitization and clear; never a real OTP.",
+    "art": "practice-quad.webp",
+    "tag": "recoil-quad-practice"
+  },
+  {
+    "slug": "recoil-review-stamp",
+    "title": "Review Stamp",
+    "category": "Actions",
+    "description": "Native modal local frame approval with confirm/cancel/Escape and revoke.",
+    "art": "review-stamp.webp",
+    "tag": "recoil-review-stamp"
   }
 ];
