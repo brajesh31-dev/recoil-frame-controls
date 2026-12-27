@@ -102,3 +102,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-panel-seam`: left region width 20–80.
 - `recoil-ratio-gear`: a,b,gcd,first,second or null.
 - `recoil-word-seeker`: content setter and query,count,index.
+
+- `recoil-slug-press`: normalized local identifier.
+- `recoil-month-wheel`: month,quarter,days.
+- `recoil-column-fold`: ordered visible columns array.
