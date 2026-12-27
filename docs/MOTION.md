@@ -225,3 +225,12 @@ An interlocking gear cel reacts to actual integer ratio recomputation; invalid v
 
 ## Word Seeker
 A directional scanning ribbon follows the true current match, forward and reverse with wrapping.
+
+## Slug Press
+A press plate compresses as real characters are normalized; the actual resulting identifier is exposed in form state.
+
+## Month Wheel
+A gear wheel rotates according to the actual signed month change and stays bounded.
+
+## Column Fold
+A paper folding cel opens or retracts in the correct direction when actual table columns are shown or hidden.
