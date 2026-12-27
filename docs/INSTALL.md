@@ -1,7 +1,9 @@
 # Install
-Each demo provides its one-file module. Import that file, use its tag from catalog.js and set a form name. The full kit will be available as an offline archive and separate GitHub Packages releases when verified. No external asset fetching is necessary.
+Each demo provides its one-file module. Import that file, use its tag from catalog.js and set a form name. Download exact offline archives and checksums from [GitHub Releases](https://github.com/brajesh31-dev/recoil-frame-controls/releases). The GitHub Packages registry is a separate verification step; check the release workflow before installing. No external asset fetching is necessary.
 
-## Individual package names (GitHub registry; release pending)
+## Individual package names (GitHub Packages registry)
+
+Configure the scope in your project `.npmrc` for GitHub Packages: `@brajesh31-dev:registry=https://npm.pkg.github.com`. Use your own authorized registry credentials; never commit tokens. Alternatively download a specific `.tgz` from the release, validate against SHA256SUMS and install with `npm i ./archive.tgz`. Public npm publication is not included.
 
 | Control | Install command |
 |---|---|
