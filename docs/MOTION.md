@@ -117,3 +117,12 @@ The unit swap moves the opposing color bands only after swapping and calculating
 
 ## Page Slide
 The displayed actual page slides and bends in the direction of index change, with independent stacked page art. Boundary buttons disable accurately.
+
+## Step Impact
+Actual step completion stamps its paper cell; navigating forward or reopening an earlier step sends a directional impact arc while the valid progress remains explicit.
+
+## Email Fold
+Original envelope folds into a single contact accent precisely when the actual native format changes from invalid to valid. Invalid input never plays success.
+
+## Weekly Petals
+Only the genuinely changed weekday petals compress and rebound, joined by a short directional seven-part sheet accent. Weekdays and weekend are real state replacements.
