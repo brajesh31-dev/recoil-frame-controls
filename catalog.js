@@ -86,7 +86,8 @@ export const ITEMS=[
     "category": "Messages",
     "description": "Actual tooltip with hover, focus, touch and Escape, opening bubble and original accent ring.",
     "art": "tip-aura.webp",
-    "tag": "recoil-aura-tip"
+    "tag": "recoil-aura-tip",
+    "version": 2
   },
   {
     "slug": "recoil-crater-intake",
