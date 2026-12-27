@@ -705,5 +705,29 @@ export const ITEMS=[
     "description": "Page through actual local records and clamp the page when page size changes.",
     "art": "sheet-pager.webp",
     "tag": "recoil-sheet-pager"
+  },
+  {
+    "slug": "recoil-mirror-cel",
+    "title": "Mirror Cel",
+    "category": "Actions",
+    "description": "Turn or mirror an actual included original directional cel with independent reversible state.",
+    "art": "mirror-cel.webp",
+    "tag": "recoil-mirror-cel"
+  },
+  {
+    "slug": "recoil-repeat-date",
+    "title": "Repeat Date",
+    "category": "Fields",
+    "description": "Compute the next chosen weekday strictly after an explicit civil date.",
+    "art": "repeat-date.webp",
+    "tag": "recoil-repeat-date"
+  },
+  {
+    "slug": "recoil-alpha-ink",
+    "title": "Alpha Ink",
+    "category": "Range",
+    "description": "Choose two original ink colors and calculate the actual channel-blended composite at any opacity.",
+    "art": "alpha-ink.webp",
+    "tag": "recoil-alpha-ink"
   }
 ];
