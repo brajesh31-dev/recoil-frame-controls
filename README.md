@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 45; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 48; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -63,6 +63,9 @@ Download one control file from its full demo, import via a module script, then p
 | Step Impact | `@brajesh31-dev/recoil-step-impact` |
 | Email Fold | `@brajesh31-dev/recoil-email-fold` |
 | Weekly Petals | `@brajesh31-dev/recoil-weekly-petals` |
+| Reading Brush | `@brajesh31-dev/recoil-reading-brush` |
+| Type Scale | `@brajesh31-dev/recoil-type-scale` |
+| Bookmark Pennants | `@brajesh31-dev/recoil-bookmark-pennants` |
 
 ## Build and verification
 
