@@ -681,5 +681,29 @@ export const ITEMS=[
     "description": "Edit isolated local grid and guide preferences in a native dialog; apply, cancel or Escape.",
     "art": "preference-fold.webp",
     "tag": "recoil-preference-fold"
+  },
+  {
+    "slug": "recoil-caption-fold",
+    "title": "Caption Fold",
+    "category": "Actions",
+    "description": "Expand and collapse a real multiline caption with native keyboard interaction.",
+    "art": "caption-fold.webp",
+    "tag": "recoil-caption-fold"
+  },
+  {
+    "slug": "recoil-score-balance",
+    "title": "Score Balance",
+    "category": "Fields",
+    "description": "Compute the exact weighted score of two real bounded values and conserved weight.",
+    "art": "score-balance.webp",
+    "tag": "recoil-score-balance"
+  },
+  {
+    "slug": "recoil-sheet-pager",
+    "title": "Sheet Pager",
+    "category": "Navigation",
+    "description": "Page through actual local records and clamp the page when page size changes.",
+    "art": "sheet-pager.webp",
+    "tag": "recoil-sheet-pager"
   }
 ];
