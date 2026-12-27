@@ -24,7 +24,10 @@
     "./recoil-crater-intake": "./controls/recoil-crater-intake.js",
     "./recoil-command-cut": "./controls/recoil-command-cut.js",
     "./recoil-signal-aura": "./controls/recoil-signal-aura.js",
-    "./recoil-fold-select": "./controls/recoil-fold-select.js"
+    "./recoil-fold-select": "./controls/recoil-fold-select.js",
+    "./recoil-liquid-refresh": "./controls/recoil-liquid-refresh.js",
+    "./recoil-wind-deck": "./controls/recoil-wind-deck.js",
+    "./recoil-echo-stepper": "./controls/recoil-echo-stepper.js"
   },
   "files": [
     "controls",
