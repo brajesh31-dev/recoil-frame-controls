@@ -26,4 +26,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Flash Copy | `npm i @brajesh31-dev/recoil-flash-copy` |
 | Fan Accordion | `npm i @brajesh31-dev/recoil-fan-accordion` |
 | Afterimage Segments | `npm i @brajesh31-dev/recoil-afterimage-segments` |
+| Comet Composer | `npm i @brajesh31-dev/recoil-comet-composer` |
+| Quad Practice | `npm i @brajesh31-dev/recoil-quad-practice` |
+| Review Stamp | `npm i @brajesh31-dev/recoil-review-stamp` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
