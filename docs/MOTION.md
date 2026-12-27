@@ -81,3 +81,12 @@ Captured drag handle changes actual layer order at drop, FLIP animates the affec
 
 ## Overdrive Dial
 Rotary needle and hub follow actual pointer angle continuously within a safe arc; keyboard increments transition to the chosen real value, and mode color changes across the threshold.
+
+## Calendar Leaf
+The actual selected day drives the printed calendar leaf. Advancing and retreating fold from opposite directions and respects the real date bounds.
+
+## Pigment Mixer
+Color output changes directly as each real slider moves; a layered pigment accent plays only at committed changes, not continuous distracting decoration.
+
+## Chip Budget
+Each added or removed chip is a genuine allocation. The affected real row compresses and rebounds, with directional chip streaks and exact conservation.
