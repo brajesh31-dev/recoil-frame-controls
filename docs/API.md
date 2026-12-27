@@ -114,3 +114,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-caption-fold`: content setter and boolean expanded value.
 - `recoil-score-balance`: a,b,weight,score.
 - `recoil-sheet-pager`: page,size,rows.
+
+- `recoil-mirror-cel`: rotation 0–270 and mirrored flag.
+- `recoil-repeat-date`: reference,weekday,next,days or null.
+- `recoil-alpha-ink`: base,ink,opacity,result.
