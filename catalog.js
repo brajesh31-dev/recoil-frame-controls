@@ -411,5 +411,29 @@ export const ITEMS=[
     "description": "Editable native hex colors and actual selected palette entry with contrast-aware numbered labels.",
     "art": "palette-chips.webp",
     "tag": "recoil-palette-chips"
+  },
+  {
+    "slug": "recoil-task-board",
+    "title": "Task Board",
+    "category": "Data",
+    "description": "Editable local tasks with actual complete, add/remove and exact undo.",
+    "art": "task-board.webp",
+    "tag": "recoil-task-board"
+  },
+  {
+    "slug": "recoil-report-fan",
+    "title": "Report Fan",
+    "category": "Data",
+    "description": "Actual local JSON/CSV download, caller-supplied rows and escaped CSV cells.",
+    "art": "report-fan.webp",
+    "tag": "recoil-report-fan"
+  },
+  {
+    "slug": "recoil-parser-braces",
+    "title": "Parser Braces",
+    "category": "Fields",
+    "description": "Actual local JSON parsing, formatting and native form validation, never execute input.",
+    "art": "parser-braces.webp",
+    "tag": "recoil-parser-braces"
   }
 ];
