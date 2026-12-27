@@ -584,5 +584,29 @@ export const ITEMS=[
     "description": "Measure elapsed monotonic time, pause/resume, and record six genuine lap snapshots.",
     "art": "lap-clock.webp",
     "tag": "recoil-lap-clock"
+  },
+  {
+    "slug": "recoil-format-reel",
+    "title": "Format Reel",
+    "category": "Fields",
+    "description": "Format actual numbers with locale and currency display; no conversion or external exchange rates.",
+    "art": "format-reel.webp",
+    "tag": "recoil-format-reel"
+  },
+  {
+    "slug": "recoil-mode-shutter",
+    "title": "Mode Shutter",
+    "category": "Selection",
+    "description": "Native three-state selection with independent rest, auto and active values.",
+    "art": "mode-shutter.webp",
+    "tag": "recoil-mode-shutter"
+  },
+  {
+    "slug": "recoil-frame-validation",
+    "title": "Frame Validation",
+    "category": "Fields",
+    "description": "Validate real scene name and frame quantity, lock a snapshot, and invalidate on edit.",
+    "art": "frame-validation.webp",
+    "tag": "recoil-frame-validation"
   }
 ];
