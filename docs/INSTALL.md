@@ -68,4 +68,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Crop Cel | `npm i @brajesh31-dev/recoil-crop-cel` |
 | Time Track | `npm i @brajesh31-dev/recoil-time-track` |
 | CSV Frames | `npm i @brajesh31-dev/recoil-csv-frames` |
+| Contrast Split | `npm i @brajesh31-dev/recoil-contrast-split` |
+| Chord Cel | `npm i @brajesh31-dev/recoil-chord-cel` |
+| Impact Point | `npm i @brajesh31-dev/recoil-impact-point` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
