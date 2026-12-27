@@ -508,5 +508,29 @@ export const ITEMS=[
     "description": "Parse quoted CSV locally and preview literal cells with validation.",
     "art": "csv-frames.webp",
     "tag": "recoil-csv-frames"
+  },
+  {
+    "slug": "recoil-contrast-split",
+    "title": "Contrast Split",
+    "category": "Fields",
+    "description": "Choose foreground and background independently and calculate exact WCAG contrast thresholds.",
+    "art": "contrast-split.webp",
+    "tag": "recoil-contrast-split"
+  },
+  {
+    "slug": "recoil-chord-cel",
+    "title": "Chord Cel",
+    "category": "Fields",
+    "description": "Capture a focused application key or Shift combination; Escape cancels; no global listener or browser modifier shortcuts.",
+    "art": "chord-cel.webp",
+    "tag": "recoil-chord-cel"
+  },
+  {
+    "slug": "recoil-impact-point",
+    "title": "Impact Point",
+    "category": "Range",
+    "description": "Select an actual two-axis normalized point with pointer or keyboard sliders.",
+    "art": "impact-point.webp",
+    "tag": "recoil-impact-point"
   }
 ];
