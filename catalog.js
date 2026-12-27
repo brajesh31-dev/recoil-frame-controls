@@ -472,7 +472,7 @@ export const ITEMS=[
   {
     "slug": "recoil-share-seam",
     "title": "Share Seam",
-    "category": "Range",
+    "category": "Ranges",
     "description": "Allocate two exact conserved shares totaling one hundred percent.",
     "art": "share-seam.webp",
     "tag": "recoil-share-seam"
@@ -529,7 +529,7 @@ export const ITEMS=[
   {
     "slug": "recoil-impact-point",
     "title": "Impact Point",
-    "category": "Range",
+    "category": "Ranges",
     "description": "Select an actual two-axis normalized point with pointer or keyboard sliders.",
     "art": "impact-point.webp",
     "tag": "recoil-impact-point"
@@ -545,7 +545,7 @@ export const ITEMS=[
   {
     "slug": "recoil-ink-compare",
     "title": "Ink Compare",
-    "category": "Range",
+    "category": "Ranges",
     "description": "Reveal a finished original ink cel over its original rough study with a real clip edge.",
     "art": [
       "ink-compare-study.webp",
@@ -612,7 +612,7 @@ export const ITEMS=[
   {
     "slug": "recoil-panel-seam",
     "title": "Panel Seam",
-    "category": "Range",
+    "category": "Ranges",
     "description": "Resize two actual preview panes through a physical handle or native keyboard slider.",
     "art": "panel-seam.webp",
     "tag": "recoil-panel-seam"
@@ -725,7 +725,7 @@ export const ITEMS=[
   {
     "slug": "recoil-alpha-ink",
     "title": "Alpha Ink",
-    "category": "Range",
+    "category": "Ranges",
     "description": "Choose two original ink colors and calculate the actual channel-blended composite at any opacity.",
     "art": "alpha-ink.webp",
     "tag": "recoil-alpha-ink"
