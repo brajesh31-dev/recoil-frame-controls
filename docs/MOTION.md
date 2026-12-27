@@ -72,3 +72,12 @@ Only the changed bars compress and rebound in directional sequence, making the t
 
 ## Notice Stack
 Add and restore shift the real list and ignite opposite-direction original layered ribbon accents. Dismiss and read state remain independent, with an exact restoration position.
+
+## Curl Popover
+The anchored local popover unrolls from its own hinge with distinct paper curl artwork, then returns focus on committed choice or Escape.
+
+## Rail Sort
+Captured drag handle changes actual layer order at drop, FLIP animates the affected real rows from original positions and a distinct rail streak reinforces the move. Boundary moves are prevented.
+
+## Overdrive Dial
+Rotary needle and hub follow actual pointer angle continuously within a safe arc; keyboard increments transition to the chosen real value, and mode color changes across the threshold.
