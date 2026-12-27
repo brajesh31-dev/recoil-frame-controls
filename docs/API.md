@@ -82,3 +82,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-crop-cel`: value x,y,w,h percentages in bounded crop.
 - `recoil-time-track`: value start/end/minutes/overnight or null.
 - `recoil-csv-frames`: value parsed arrays or null; native validity.
+
+- `recoil-contrast-split`: fg,bg,ratio,aa,aaa,large.
+- `recoil-chord-cel`: captured key string or empty.
+- `recoil-impact-point`: x,y integer positions from 0–100.
