@@ -484,5 +484,29 @@ export const ITEMS=[
     "description": "Edit four actual numeric values and see the animated plot and exact sum.",
     "art": "graph-impacts.webp",
     "tag": "recoil-graph-impacts"
+  },
+  {
+    "slug": "recoil-crop-cel",
+    "title": "Crop Cel",
+    "category": "Data",
+    "description": "Crop the included original action cel and save actual PNG pixels locally.",
+    "art": "crop-cel.webp",
+    "tag": "recoil-crop-cel"
+  },
+  {
+    "slug": "recoil-time-track",
+    "title": "Time Track",
+    "category": "Fields",
+    "description": "Select two civil times and calculate precise overnight duration.",
+    "art": "time-track.webp",
+    "tag": "recoil-time-track"
+  },
+  {
+    "slug": "recoil-csv-frames",
+    "title": "CSV Frames",
+    "category": "Data",
+    "description": "Parse quoted CSV locally and preview literal cells with validation.",
+    "art": "csv-frames.webp",
+    "tag": "recoil-csv-frames"
   }
 ];
