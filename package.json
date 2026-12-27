@@ -48,7 +48,10 @@
     "./recoil-range-plumes": "./controls/recoil-range-plumes.js",
     "./recoil-tag-fan": "./controls/recoil-tag-fan.js",
     "./recoil-date-span": "./controls/recoil-date-span.js",
-    "./recoil-coin-total": "./controls/recoil-coin-total.js"
+    "./recoil-coin-total": "./controls/recoil-coin-total.js",
+    "./recoil-check-sheets": "./controls/recoil-check-sheets.js",
+    "./recoil-conversion-swap": "./controls/recoil-conversion-swap.js",
+    "./recoil-page-slide": "./controls/recoil-page-slide.js"
   },
   "files": [
     "controls",
