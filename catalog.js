@@ -387,5 +387,29 @@ export const ITEMS=[
     "description": "Real local favorites per record with independent toggles and undo of exact previous set.",
     "art": "bookmark-pennants.webp",
     "tag": "recoil-bookmark-pennants"
+  },
+  {
+    "slug": "recoil-cel-zoom",
+    "title": "Cel Zoom",
+    "category": "Data",
+    "description": "Actual scale and two-axis crop of original illustrated cel artwork with native range controls.",
+    "art": "zoom-cel.webp",
+    "tag": "recoil-cel-zoom"
+  },
+  {
+    "slug": "recoil-zone-orbits",
+    "title": "Zone Orbits",
+    "category": "Data",
+    "description": "Real timezone conversion from explicit UTC date/time and selected IANA zone, no network.",
+    "art": "zone-orbits.webp",
+    "tag": "recoil-zone-orbits"
+  },
+  {
+    "slug": "recoil-palette-chips",
+    "title": "Palette Chips",
+    "category": "Fields",
+    "description": "Editable native hex colors and actual selected palette entry with contrast-aware numbered labels.",
+    "art": "palette-chips.webp",
+    "tag": "recoil-palette-chips"
   }
 ];
