@@ -23,4 +23,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Liquid Refresh | `npm i @brajesh31-dev/recoil-liquid-refresh` |
 | Wind Deck | `npm i @brajesh31-dev/recoil-wind-deck` |
 | Echo Stepper | `npm i @brajesh31-dev/recoil-echo-stepper` |
+| Flash Copy | `npm i @brajesh31-dev/recoil-flash-copy` |
+| Fan Accordion | `npm i @brajesh31-dev/recoil-fan-accordion` |
+| Afterimage Segments | `npm i @brajesh31-dev/recoil-afterimage-segments` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
