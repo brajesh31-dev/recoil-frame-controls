@@ -96,7 +96,10 @@
     "./recoil-preference-fold": "./controls/recoil-preference-fold.js",
     "./recoil-caption-fold": "./controls/recoil-caption-fold.js",
     "./recoil-score-balance": "./controls/recoil-score-balance.js",
-    "./recoil-sheet-pager": "./controls/recoil-sheet-pager.js"
+    "./recoil-sheet-pager": "./controls/recoil-sheet-pager.js",
+    "./recoil-mirror-cel": "./controls/recoil-mirror-cel.js",
+    "./recoil-repeat-date": "./controls/recoil-repeat-date.js",
+    "./recoil-alpha-ink": "./controls/recoil-alpha-ink.js"
   },
   "files": [
     "controls",
