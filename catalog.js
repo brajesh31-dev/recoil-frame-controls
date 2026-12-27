@@ -608,5 +608,29 @@ export const ITEMS=[
     "description": "Validate real scene name and frame quantity, lock a snapshot, and invalidate on edit.",
     "art": "frame-validation.webp",
     "tag": "recoil-frame-validation"
+  },
+  {
+    "slug": "recoil-panel-seam",
+    "title": "Panel Seam",
+    "category": "Range",
+    "description": "Resize two actual preview panes through a physical handle or native keyboard slider.",
+    "art": "panel-seam.webp",
+    "tag": "recoil-panel-seam"
+  },
+  {
+    "slug": "recoil-ratio-gear",
+    "title": "Ratio Gear",
+    "category": "Fields",
+    "description": "Simplify two positive integers using their exact greatest common divisor.",
+    "art": "ratio-gear.webp",
+    "tag": "recoil-ratio-gear"
+  },
+  {
+    "slug": "recoil-word-seeker",
+    "title": "Word Seeker",
+    "category": "Fields",
+    "description": "Search literal substrings and cycle through actual highlighted matches.",
+    "art": "word-seeker.webp",
+    "tag": "recoil-word-seeker"
   }
 ];
