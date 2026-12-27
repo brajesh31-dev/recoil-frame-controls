@@ -56,4 +56,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Cel Zoom | `npm i @brajesh31-dev/recoil-cel-zoom` |
 | Zone Orbits | `npm i @brajesh31-dev/recoil-zone-orbits` |
 | Palette Chips | `npm i @brajesh31-dev/recoil-palette-chips` |
+| Task Board | `npm i @brajesh31-dev/recoil-task-board` |
+| Report Fan | `npm i @brajesh31-dev/recoil-report-fan` |
+| Parser Braces | `npm i @brajesh31-dev/recoil-parser-braces` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
