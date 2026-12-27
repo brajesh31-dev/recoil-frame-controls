@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 33; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 36; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -51,6 +51,9 @@ Download one control file from its full demo, import via a module script, then p
 | Calendar Leaf | `@brajesh31-dev/recoil-calendar-leaf` |
 | Pigment Mixer | `@brajesh31-dev/recoil-pigment-mixer` |
 | Chip Budget | `@brajesh31-dev/recoil-chip-budget` |
+| Interval Timer | `@brajesh31-dev/recoil-interval-timer` |
+| Index Filter | `@brajesh31-dev/recoil-index-filter` |
+| Range Plumes | `@brajesh31-dev/recoil-range-plumes` |
 
 ## Build and verification
 
