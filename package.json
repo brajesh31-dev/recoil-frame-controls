@@ -102,7 +102,12 @@
     "./recoil-alpha-ink": "./controls/recoil-alpha-ink.js",
     "./recoil-frame-snap": "./controls/recoil-frame-snap.js",
     "./recoil-legend-ink": "./controls/recoil-legend-ink.js",
-    "./recoil-delta-blade": "./controls/recoil-delta-blade.js"
+    "./recoil-delta-blade": "./controls/recoil-delta-blade.js",
+    "./recoil-anchor-grid": "./controls/recoil-anchor-grid.js",
+    "./recoil-local-vault": "./controls/recoil-local-vault.js",
+    "./recoil-schema-check": "./controls/recoil-schema-check.js",
+    "./recoil-format-proof": "./controls/recoil-format-proof.js",
+    "./recoil-final-impact": "./controls/recoil-final-impact.js"
   },
   "files": [
     "controls",
