@@ -135,3 +135,12 @@ Selection changes actual text geometry and wraps rather than scaling a screensho
 
 ## Bookmark Pennants
 The actual favorite button compresses and springs for its own row, while original pennant accents reverse direction on removal or Undo.
+
+## Cel Zoom
+Zoom and pan change the real original image transform and origin, not a replacement picture. Direction and reduced-motion mode preserve actual position.
+
+## Zone Orbits
+The original three-clock arc rotates once when an actual reference or zone changes. The formatted local date and clock use native Intl timezone rules.
+
+## Palette Chips
+The affected real swatch rebounds on selection or a committed edit, with original chip silhouettes. Actual colors and selected index remain form values.
