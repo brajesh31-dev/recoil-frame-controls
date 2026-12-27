@@ -252,3 +252,12 @@ The weighted beam itself tilts with the real normalized weighting; numeric resul
 
 ## Sheet Pager
 Actual page contents change on directional cel sweep, and previous/next respect true list bounds.
+
+## Mirror Cel
+The original cel physically rotates by quarter turns and flips independently; reversal follows the continuous accumulated rotation.
+
+## Repeat Date
+The date strip reels to the actual next occurrence; leap-day and same-weekday handling are exact.
+
+## Alpha Ink
+The image and ink overlay fade with the actual selected alpha; exact blended result is separately reported.
