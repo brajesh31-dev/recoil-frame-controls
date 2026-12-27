@@ -89,4 +89,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Aspect Lock | `npm i @brajesh31-dev/recoil-aspect-lock` |
 | Byte Gauge | `npm i @brajesh31-dev/recoil-byte-gauge` |
 | Preference Fold | `npm i @brajesh31-dev/recoil-preference-fold` |
+| Caption Fold | `npm i @brajesh31-dev/recoil-caption-fold` |
+| Score Balance | `npm i @brajesh31-dev/recoil-score-balance` |
+| Sheet Pager | `npm i @brajesh31-dev/recoil-sheet-pager` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
