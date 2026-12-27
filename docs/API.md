@@ -26,3 +26,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-flash-copy`: text string, read-only boolean value.
 - `recoil-fan-accordion`: value timing/color/cleanup or null.
 - `recoil-afterimage-segments`: value draft/normal/final.
+
+- `recoil-comet-composer`: draft string, read-only value delivered message.
+- `recoil-quad-practice`: value string 0–4 numeric digits, practice only.
+- `recoil-review-stamp`: read-only boolean value of local approval.
