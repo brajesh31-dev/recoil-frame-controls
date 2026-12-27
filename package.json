@@ -87,7 +87,10 @@
     "./recoil-frame-validation": "./controls/recoil-frame-validation.js",
     "./recoil-panel-seam": "./controls/recoil-panel-seam.js",
     "./recoil-ratio-gear": "./controls/recoil-ratio-gear.js",
-    "./recoil-word-seeker": "./controls/recoil-word-seeker.js"
+    "./recoil-word-seeker": "./controls/recoil-word-seeker.js",
+    "./recoil-slug-press": "./controls/recoil-slug-press.js",
+    "./recoil-month-wheel": "./controls/recoil-month-wheel.js",
+    "./recoil-column-fold": "./controls/recoil-column-fold.js"
   },
   "files": [
     "controls",
