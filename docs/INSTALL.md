@@ -77,4 +77,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Type Alignment | `npm i @brajesh31-dev/recoil-type-alignment` |
 | Cel Transfer | `npm i @brajesh31-dev/recoil-cel-transfer` |
 | Lap Clock | `npm i @brajesh31-dev/recoil-lap-clock` |
+| Format Reel | `npm i @brajesh31-dev/recoil-format-reel` |
+| Mode Shutter | `npm i @brajesh31-dev/recoil-mode-shutter` |
+| Frame Validation | `npm i @brajesh31-dev/recoil-frame-validation` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
