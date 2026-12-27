@@ -110,3 +110,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-aspect-lock`: width,height,locked.
 - `recoil-byte-gauge`: bytes,points,units,valid.
 - `recoil-preference-fold`: committed grid and guides flags.
+
+- `recoil-caption-fold`: content setter and boolean expanded value.
+- `recoil-score-balance`: a,b,weight,score.
+- `recoil-sheet-pager`: page,size,rows.
