@@ -180,3 +180,12 @@ The illuminated time band moves to the actual native endpoints and wraps at midn
 
 ## CSV Frames
 Film strips advance only on successful parsing; invalid text never executes and does not show stale table rows.
+
+## Contrast Split
+An original collision cel crosses the actual color proof when either color changes; exact ratio and badges follow the real pair.
+
+## Chord Cel
+A keyed impact cel reacts to genuine captured input; no capture outside the explicitly armed focused button.
+
+## Impact Point
+The impact reticle is the real moving point, tracks pointer immediately in both axes and restores on gesture cancellation.
