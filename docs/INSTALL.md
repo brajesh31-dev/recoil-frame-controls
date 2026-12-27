@@ -74,4 +74,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Selection Cut | `npm i @brajesh31-dev/recoil-selection-cut` |
 | Ink Compare | `npm i @brajesh31-dev/recoil-ink-compare` |
 | Deadline Drum | `npm i @brajesh31-dev/recoil-deadline-drum` |
+| Type Alignment | `npm i @brajesh31-dev/recoil-type-alignment` |
+| Cel Transfer | `npm i @brajesh31-dev/recoil-cel-transfer` |
+| Lap Clock | `npm i @brajesh31-dev/recoil-lap-clock` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
