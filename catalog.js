@@ -363,5 +363,29 @@ export const ITEMS=[
     "description": "Native weekday checkboxes with exact local recurrence mask and weekday/weekend/clear alternatives.",
     "art": "weekly-petals.webp",
     "tag": "recoil-weekly-petals"
+  },
+  {
+    "slug": "recoil-reading-brush",
+    "title": "Reading Brush",
+    "category": "Fields",
+    "description": "Actual bounded local textarea measures words, Unicode code points and estimated reading seconds.",
+    "art": "reading-brush.webp",
+    "tag": "recoil-reading-brush"
+  },
+  {
+    "slug": "recoil-type-scale",
+    "title": "Type Scale",
+    "category": "Fields",
+    "description": "Native font size control updates a live actual type preview at 12\u201332px.",
+    "art": "type-scale.webp",
+    "tag": "recoil-type-scale"
+  },
+  {
+    "slug": "recoil-bookmark-pennants",
+    "title": "Bookmark Pennants",
+    "category": "Data",
+    "description": "Real local favorites per record with independent toggles and undo of exact previous set.",
+    "art": "bookmark-pennants.webp",
+    "tag": "recoil-bookmark-pennants"
   }
 ];
