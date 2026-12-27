@@ -75,7 +75,10 @@
     "./recoil-csv-frames": "./controls/recoil-csv-frames.js",
     "./recoil-contrast-split": "./controls/recoil-contrast-split.js",
     "./recoil-chord-cel": "./controls/recoil-chord-cel.js",
-    "./recoil-impact-point": "./controls/recoil-impact-point.js"
+    "./recoil-impact-point": "./controls/recoil-impact-point.js",
+    "./recoil-selection-cut": "./controls/recoil-selection-cut.js",
+    "./recoil-ink-compare": "./controls/recoil-ink-compare.js",
+    "./recoil-deadline-drum": "./controls/recoil-deadline-drum.js"
   },
   "files": [
     "controls",
