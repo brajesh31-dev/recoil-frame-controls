@@ -261,3 +261,12 @@ The date strip reels to the actual next occurrence; leap-day and same-weekday ha
 
 ## Alpha Ink
 The image and ink overlay fade with the actual selected alpha; exact blended result is separately reported.
+
+## Frame Snap
+A physical keyframe marker moves to the quantized position while the raw cursor remains independent; ties round up.
+
+## Legend Ink
+An actual selected bar rises from the plot baseline while removed series disappears; total uses only visible data.
+
+## Delta Blade
+A direction-sensitive blade travels across the actual signed delta result and reverses for a decrease.
