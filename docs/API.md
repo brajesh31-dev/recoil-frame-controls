@@ -38,3 +38,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-curl-popover`: value ink/tone/paper.
 - `recoil-rail-sort`: read-only array value.
 - `recoil-overdrive-dial`: value 0–100.
+
+- `recoil-calendar-leaf`: value ISO date, min and max ISO date.
+- `recoil-pigment-mixer`: value hex, hsl array, contrast number.
+- `recoil-chip-budget`: read-only allocation object, free count.
