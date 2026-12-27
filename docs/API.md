@@ -30,3 +30,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-comet-composer`: draft string, read-only value delivered message.
 - `recoil-quad-practice`: value string 0–4 numeric digits, practice only.
 - `recoil-review-stamp`: read-only boolean value of local approval.
+
+- `recoil-charge-hold`: read-only boolean value, progress 0–1.
+- `recoil-pulse-rating`: value 1–5.
+- `recoil-notice-stack`: read-only array value, unread number.
