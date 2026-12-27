@@ -66,7 +66,10 @@
     "./recoil-parser-braces": "./controls/recoil-parser-braces.js",
     "./recoil-history-cels": "./controls/recoil-history-cels.js",
     "./recoil-query-ribbons": "./controls/recoil-query-ribbons.js",
-    "./recoil-practice-shield": "./controls/recoil-practice-shield.js"
+    "./recoil-practice-shield": "./controls/recoil-practice-shield.js",
+    "./recoil-capacity-cels": "./controls/recoil-capacity-cels.js",
+    "./recoil-share-seam": "./controls/recoil-share-seam.js",
+    "./recoil-graph-impacts": "./controls/recoil-graph-impacts.js"
   },
   "files": [
     "controls",
