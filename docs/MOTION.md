@@ -234,3 +234,12 @@ A gear wheel rotates according to the actual signed month change and stays bound
 
 ## Column Fold
 A paper folding cel opens or retracts in the correct direction when actual table columns are shown or hidden.
+
+## Aspect Lock
+The illustrated frame actually resizes to correct aspect ratio, with real bounded integer dimensions.
+
+## Byte Gauge
+The impact marker moves with real encoded byte use and changes to red at overflow; actual form validity reports errors.
+
+## Preference Fold
+A folding cel opens only on applied settings; the actual preview grid/guides change, canceled draft never commits.
