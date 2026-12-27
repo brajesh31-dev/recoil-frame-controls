@@ -99,3 +99,12 @@ Filter and sort operations redraw the real rows and trigger opposite-direction i
 
 ## Range Plumes
 Both native controls adjust the genuine range span; lower and upper markers cannot cross. Distinct opposing plume effects play only on committed changes.
+
+## Tag Fan
+A real tag enters as a folded tag while removal or undo rotates the remaining tag and returns the matching directional fan accent.
+
+## Date Span
+Endpoint changes expand the original joined date ribbon in the corresponding direction. The numeric day count is computed from actual civil dates, not the animation.
+
+## Coin Total
+A distinct coin stack rises only after the actual input commits, with cent-based total and separately visible tax and subtotal.
