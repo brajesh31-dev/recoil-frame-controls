@@ -15,7 +15,10 @@
     "./recoil-drift-rail": "./controls/recoil-drift-rail.js",
     "./recoil-feather-check": "./controls/recoil-feather-check.js",
     "./recoil-orbit-radio": "./controls/recoil-orbit-radio.js",
-    "./recoil-ink-field": "./controls/recoil-ink-field.js"
+    "./recoil-ink-field": "./controls/recoil-ink-field.js",
+    "./recoil-backdraft-tabs": "./controls/recoil-backdraft-tabs.js",
+    "./recoil-dust-progress": "./controls/recoil-dust-progress.js",
+    "./recoil-spark-rating": "./controls/recoil-spark-rating.js"
   },
   "files": [
     "controls",
