@@ -98,3 +98,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-format-reel`: amount,locale,display,formatted or null.
 - `recoil-mode-shutter`: rest,auto,active.
 - `recoil-frame-validation`: confirmed name and frames or null.
+
+- `recoil-panel-seam`: left region width 20–80.
+- `recoil-ratio-gear`: a,b,gcd,first,second or null.
+- `recoil-word-seeker`: content setter and query,count,index.
