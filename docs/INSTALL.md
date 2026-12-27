@@ -20,4 +20,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Command Cut | `npm i @brajesh31-dev/recoil-command-cut` |
 | Signal Aura | `npm i @brajesh31-dev/recoil-signal-aura` |
 | Fold Select | `npm i @brajesh31-dev/recoil-fold-select` |
+| Liquid Refresh | `npm i @brajesh31-dev/recoil-liquid-refresh` |
+| Wind Deck | `npm i @brajesh31-dev/recoil-wind-deck` |
+| Echo Stepper | `npm i @brajesh31-dev/recoil-echo-stepper` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
