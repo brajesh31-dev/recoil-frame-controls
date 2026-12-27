@@ -460,5 +460,29 @@ export const ITEMS=[
     "description": "Five illustrative character rules for fixed sample phrases, not real credentials or security assurance.",
     "art": "practice-shield.webp",
     "tag": "recoil-practice-shield"
+  },
+  {
+    "slug": "recoil-capacity-cels",
+    "title": "Capacity Cels",
+    "category": "Selection",
+    "description": "Five native choices feed three real bounded cel slots.",
+    "art": "capacity-cels.webp",
+    "tag": "recoil-capacity-cels"
+  },
+  {
+    "slug": "recoil-share-seam",
+    "title": "Share Seam",
+    "category": "Range",
+    "description": "Allocate two exact conserved shares totaling one hundred percent.",
+    "art": "share-seam.webp",
+    "tag": "recoil-share-seam"
+  },
+  {
+    "slug": "recoil-graph-impacts",
+    "title": "Graph Impacts",
+    "category": "Data",
+    "description": "Edit four actual numeric values and see the animated plot and exact sum.",
+    "art": "graph-impacts.webp",
+    "tag": "recoil-graph-impacts"
   }
 ];
