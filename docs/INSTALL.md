@@ -14,4 +14,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Backdraft Tabs | `npm i @brajesh31-dev/recoil-backdraft-tabs` |
 | Dust Progress | `npm i @brajesh31-dev/recoil-dust-progress` |
 | Spark Rating | `npm i @brajesh31-dev/recoil-spark-rating` |
+| Ribbon Toast | `npm i @brajesh31-dev/recoil-ribbon-toast` |
+| Aura Tip | `npm i @brajesh31-dev/recoil-aura-tip` |
+| Crater Intake | `npm i @brajesh31-dev/recoil-crater-intake` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
