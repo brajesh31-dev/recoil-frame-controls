@@ -70,3 +70,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-task-board`: read-only array of task objects.
 - `recoil-report-fan`: rows array, content text, value last downloaded filename.
 - `recoil-parser-braces`: source string setter, read-only serialized value or null, valid boolean.
+
+- `recoil-history-cels`: value committed text, index and frameCount.
+- `recoil-query-ribbons`: read-only encoded local path and query.
+- `recoil-practice-shield`: read-only sample character-rule count; no phrase submitted.
