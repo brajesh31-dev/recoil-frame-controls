@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 27; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 30; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -45,6 +45,9 @@ Download one control file from its full demo, import via a module script, then p
 | Charge Hold | `@brajesh31-dev/recoil-charge-hold` |
 | Pulse Rating | `@brajesh31-dev/recoil-pulse-rating` |
 | Notice Stack | `@brajesh31-dev/recoil-notice-stack` |
+| Curl Popover | `@brajesh31-dev/recoil-curl-popover` |
+| Rail Sort | `@brajesh31-dev/recoil-rail-sort` |
+| Overdrive Dial | `@brajesh31-dev/recoil-overdrive-dial` |
 
 ## Build and verification
 
