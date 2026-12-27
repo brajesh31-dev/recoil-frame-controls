@@ -729,5 +729,29 @@ export const ITEMS=[
     "description": "Choose two original ink colors and calculate the actual channel-blended composite at any opacity.",
     "art": "alpha-ink.webp",
     "tag": "recoil-alpha-ink"
+  },
+  {
+    "slug": "recoil-frame-snap",
+    "title": "Frame Snap",
+    "category": "Fields",
+    "description": "Quantize a raw animation frame using an actual selected integer snap interval.",
+    "art": "frame-snap.webp",
+    "tag": "recoil-frame-snap"
+  },
+  {
+    "slug": "recoil-legend-ink",
+    "title": "Legend Ink",
+    "category": "Selection",
+    "description": "Control actual chart-series visibility independently and calculate exact visible total.",
+    "art": "legend-ink.webp",
+    "tag": "recoil-legend-ink"
+  },
+  {
+    "slug": "recoil-delta-blade",
+    "title": "Delta Blade",
+    "category": "Fields",
+    "description": "Compare two signed integers, compute signed difference and zero-safe relative percentage.",
+    "art": "delta-blade.webp",
+    "tag": "recoil-delta-blade"
   }
 ];
