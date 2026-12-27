@@ -11,4 +11,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Feather Check | `npm i @brajesh31-dev/recoil-feather-check` |
 | Orbit Radio | `npm i @brajesh31-dev/recoil-orbit-radio` |
 | Ink Field | `npm i @brajesh31-dev/recoil-ink-field` |
+| Backdraft Tabs | `npm i @brajesh31-dev/recoil-backdraft-tabs` |
+| Dust Progress | `npm i @brajesh31-dev/recoil-dust-progress` |
+| Spark Rating | `npm i @brajesh31-dev/recoil-spark-rating` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
