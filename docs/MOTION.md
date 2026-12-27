@@ -126,3 +126,12 @@ Original envelope folds into a single contact accent precisely when the actual n
 
 ## Weekly Petals
 Only the genuinely changed weekday petals compress and rebound, joined by a short directional seven-part sheet accent. Weekdays and weekend are real state replacements.
+
+## Reading Brush
+Script-like lines sweep only at committed editing while the live numbers always reflect actual text. Reading duration is explicitly an estimate at 220 WPM.
+
+## Type Scale
+Selection changes actual text geometry and wraps rather than scaling a screenshot. A compact type-block echo appears only when committed.
+
+## Bookmark Pennants
+The actual favorite button compresses and springs for its own row, while original pennant accents reverse direction on removal or Undo.
