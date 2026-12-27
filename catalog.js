@@ -193,5 +193,29 @@ export const ITEMS=[
     "description": "Native modal local frame approval with confirm/cancel/Escape and revoke.",
     "art": "review-stamp.webp",
     "tag": "recoil-review-stamp"
+  },
+  {
+    "slug": "recoil-charge-hold",
+    "title": "Charge Hold",
+    "category": "Actions",
+    "description": "Genuine 700ms sustained activation with pointer/keyboard support, cancel and reset.",
+    "art": "hold-charge.webp",
+    "tag": "recoil-charge-hold"
+  },
+  {
+    "slug": "recoil-pulse-rating",
+    "title": "Pulse Rating",
+    "category": "Switches",
+    "description": "Five real native intensity choices with cumulative vertical pulse bars and keyboard navigation.",
+    "art": "pulse-ladder.webp",
+    "tag": "recoil-pulse-rating"
+  },
+  {
+    "slug": "recoil-notice-stack",
+    "title": "Notice Stack",
+    "category": "Data",
+    "description": "Local notification list with actual unread count, toggle read, dismiss, restore and capacity.",
+    "art": "notice-ribbons.webp",
+    "tag": "recoil-notice-stack"
   }
 ];
