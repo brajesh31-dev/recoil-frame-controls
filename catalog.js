@@ -96,5 +96,29 @@ export const ITEMS=[
     "description": "Native local file intake or drop, size/duplicate/capacity checks, removal, no upload.",
     "art": "file-crater.webp",
     "tag": "recoil-crater-intake"
+  },
+  {
+    "slug": "recoil-command-cut",
+    "title": "Command Cut",
+    "category": "Actions",
+    "description": "Searchable local command palette applies text transformations with exact Undo and Escape.",
+    "art": "command-cut.webp",
+    "tag": "recoil-command-cut"
+  },
+  {
+    "slug": "recoil-signal-aura",
+    "title": "Signal Aura",
+    "category": "Status",
+    "description": "Seven caller-supplied status values with distinct orb geometry and contact accents, no pretend agent activity.",
+    "art": "signal-sparks.webp",
+    "tag": "recoil-signal-aura"
+  },
+  {
+    "slug": "recoil-fold-select",
+    "title": "Fold Select",
+    "category": "Fields",
+    "description": "Real accessible listbox with native keyboard actions, focus-safe dismissal and folding seam.",
+    "art": "select-fold.webp",
+    "tag": "recoil-fold-select"
   }
 ];
