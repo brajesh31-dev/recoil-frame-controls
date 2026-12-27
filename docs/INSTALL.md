@@ -71,4 +71,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Contrast Split | `npm i @brajesh31-dev/recoil-contrast-split` |
 | Chord Cel | `npm i @brajesh31-dev/recoil-chord-cel` |
 | Impact Point | `npm i @brajesh31-dev/recoil-impact-point` |
+| Selection Cut | `npm i @brajesh31-dev/recoil-selection-cut` |
+| Ink Compare | `npm i @brajesh31-dev/recoil-ink-compare` |
+| Deadline Drum | `npm i @brajesh31-dev/recoil-deadline-drum` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
