@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 12; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 15; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -30,6 +30,9 @@ Download one control file from its full demo, import via a module script, then p
 | Ribbon Toast | `@brajesh31-dev/recoil-ribbon-toast` |
 | Aura Tip | `@brajesh31-dev/recoil-aura-tip` |
 | Crater Intake | `@brajesh31-dev/recoil-crater-intake` |
+| Command Cut | `@brajesh31-dev/recoil-command-cut` |
+| Signal Aura | `@brajesh31-dev/recoil-signal-aura` |
+| Fold Select | `@brajesh31-dev/recoil-fold-select` |
 
 ## Build and verification
 
