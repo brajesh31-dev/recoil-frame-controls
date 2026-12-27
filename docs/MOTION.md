@@ -36,3 +36,12 @@ Each actual state selects a distinct badge glyph, palette, contact timing and au
 
 ## Fold Select
 Original seam blade and actual menu fan unfold as the real listbox opens; close folds back with directional artwork, focus rules remain correct.
+
+## Liquid Refresh
+Downward drag stretches the actual handle and liquid silhouette proportionally; release below threshold rolls back, successful launch splashes and caller completion updates counter.
+
+## Wind Deck
+Card tilts with actual pointer displacement, changes at a signed threshold, and finishes along a directional wind wake. Cancels and endpoints snap back.
+
+## Echo Stepper
+Changed digits enter from the sign of increment/decrement with a separately authored echo; quick consecutive changes cancel earlier rolls.
