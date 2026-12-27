@@ -17,4 +17,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Ribbon Toast | `npm i @brajesh31-dev/recoil-ribbon-toast` |
 | Aura Tip | `npm i @brajesh31-dev/recoil-aura-tip` |
 | Crater Intake | `npm i @brajesh31-dev/recoil-crater-intake` |
+| Command Cut | `npm i @brajesh31-dev/recoil-command-cut` |
+| Signal Aura | `npm i @brajesh31-dev/recoil-signal-aura` |
+| Fold Select | `npm i @brajesh31-dev/recoil-fold-select` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
