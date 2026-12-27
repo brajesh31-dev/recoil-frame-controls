@@ -93,7 +93,10 @@
     "./recoil-column-fold": "./controls/recoil-column-fold.js",
     "./recoil-aspect-lock": "./controls/recoil-aspect-lock.js",
     "./recoil-byte-gauge": "./controls/recoil-byte-gauge.js",
-    "./recoil-preference-fold": "./controls/recoil-preference-fold.js"
+    "./recoil-preference-fold": "./controls/recoil-preference-fold.js",
+    "./recoil-caption-fold": "./controls/recoil-caption-fold.js",
+    "./recoil-score-balance": "./controls/recoil-score-balance.js",
+    "./recoil-sheet-pager": "./controls/recoil-sheet-pager.js"
   },
   "files": [
     "controls",
