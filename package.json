@@ -63,7 +63,10 @@
     "./recoil-palette-chips": "./controls/recoil-palette-chips.js",
     "./recoil-task-board": "./controls/recoil-task-board.js",
     "./recoil-report-fan": "./controls/recoil-report-fan.js",
-    "./recoil-parser-braces": "./controls/recoil-parser-braces.js"
+    "./recoil-parser-braces": "./controls/recoil-parser-braces.js",
+    "./recoil-history-cels": "./controls/recoil-history-cels.js",
+    "./recoil-query-ribbons": "./controls/recoil-query-ribbons.js",
+    "./recoil-practice-shield": "./controls/recoil-practice-shield.js"
   },
   "files": [
     "controls",
