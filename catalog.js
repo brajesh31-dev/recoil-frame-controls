@@ -753,5 +753,45 @@ export const ITEMS=[
     "description": "Compare two signed integers, compute signed difference and zero-safe relative percentage.",
     "art": "delta-blade.webp",
     "tag": "recoil-delta-blade"
+  },
+  {
+    "slug": "recoil-anchor-grid",
+    "title": "Anchor Grid",
+    "category": "Selection",
+    "description": "Choose a real native 3\u00d73 anchor position with a moving impact cel.",
+    "art": "anchor-grid.webp",
+    "tag": "recoil-anchor-grid"
+  },
+  {
+    "slug": "recoil-local-vault",
+    "title": "Local Vault",
+    "category": "Actions",
+    "description": "Explicitly save, restore or clear non-secret display preferences in local storage.",
+    "art": "local-vault.webp",
+    "tag": "recoil-local-vault"
+  },
+  {
+    "slug": "recoil-schema-check",
+    "title": "Schema Check",
+    "category": "Fields",
+    "description": "Validate exact local JSON fields, types and bounds without execution or network.",
+    "art": "schema-check.webp",
+    "tag": "recoil-schema-check"
+  },
+  {
+    "slug": "recoil-format-proof",
+    "title": "Format Proof",
+    "category": "Fields",
+    "description": "Render actual record content in JSON, query string or literal plain text without sending.",
+    "art": "format-proof.webp",
+    "tag": "recoil-format-proof"
+  },
+  {
+    "slug": "recoil-final-impact",
+    "title": "Final Impact",
+    "category": "Actions",
+    "description": "Review a real local sequence and finish, confirm immutable approval, undo or invalidate on editing.",
+    "art": "final-impact.webp",
+    "tag": "recoil-final-impact"
   }
 ];
