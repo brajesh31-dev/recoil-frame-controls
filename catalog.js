@@ -434,6 +434,7 @@ export const ITEMS=[
     "category": "Fields",
     "description": "Actual local JSON parsing, formatting and native form validation, never execute input.",
     "art": "parser-braces.webp",
-    "tag": "recoil-parser-braces"
+    "tag": "recoil-parser-braces",
+    "version": 2
   }
 ];
