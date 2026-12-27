@@ -54,3 +54,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-check-sheets`: value array of selected sheet names.
 - `recoil-conversion-swap`: read-only conversion object from/to/input/output.
 - `recoil-page-slide`: value integer page, total integer 1–1000.
+
+- `recoil-step-impact`: read-only object step/done/complete.
+- `recoil-email-fold`: value string, valid boolean.
+- `recoil-weekly-petals`: value ordered array Mon–Sun.
