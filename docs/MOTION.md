@@ -45,3 +45,12 @@ Card tilts with actual pointer displacement, changes at a signed threshold, and 
 
 ## Echo Stepper
 Changed digits enter from the sign of increment/decrement with a separately authored echo; quick consecutive changes cancel earlier rolls.
+
+## Flash Copy
+Two distinct brief flash phases and physical pill recoil only after clipboard success. If unavailable, the actual text is selected for manual copy and no success animation plays.
+
+## Fan Accordion
+Panel opens as a real folding paper surface and previous panel closes faster. Independent fan artwork tracks the chosen seam and is cancelled on interruption.
+
+## Afterimage Segments
+Selection indicator physically travels from current visible position and steps across directional echoes before braking into the chosen native radio. Reversals cancel in flight.
