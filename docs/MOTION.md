@@ -90,3 +90,12 @@ Color output changes directly as each real slider moves; a layered pigment accen
 
 ## Chip Budget
 Each added or removed chip is a genuine allocation. The affected real row compresses and rebounds, with directional chip streaks and exact conservation.
+
+## Interval Timer
+The timer fills exactly against elapsed time rather than a cosmetic animation. Completion triggers an original rotary ring recoil, while pause and reset preserve honest progression.
+
+## Index Filter
+Filter and sort operations redraw the real rows and trigger opposite-direction index-card streaks, with truthful match count and retained selection.
+
+## Range Plumes
+Both native controls adjust the genuine range span; lower and upper markers cannot cross. Distinct opposing plume effects play only on committed changes.
