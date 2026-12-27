@@ -92,4 +92,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Caption Fold | `npm i @brajesh31-dev/recoil-caption-fold` |
 | Score Balance | `npm i @brajesh31-dev/recoil-score-balance` |
 | Sheet Pager | `npm i @brajesh31-dev/recoil-sheet-pager` |
+| Mirror Cel | `npm i @brajesh31-dev/recoil-mirror-cel` |
+| Repeat Date | `npm i @brajesh31-dev/recoil-repeat-date` |
+| Alpha Ink | `npm i @brajesh31-dev/recoil-alpha-ink` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
