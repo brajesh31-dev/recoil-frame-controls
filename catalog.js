@@ -657,5 +657,29 @@ export const ITEMS=[
     "description": "Show or hide actual semantic table columns while retaining one visible column.",
     "art": "column-fold.webp",
     "tag": "recoil-column-fold"
+  },
+  {
+    "slug": "recoil-aspect-lock",
+    "title": "Aspect Lock",
+    "category": "Fields",
+    "description": "Edit actual width and height, lock exact integer 4:3 or independently resize.",
+    "art": "aspect-lock.webp",
+    "tag": "recoil-aspect-lock"
+  },
+  {
+    "slug": "recoil-byte-gauge",
+    "title": "Byte Gauge",
+    "category": "Fields",
+    "description": "Count UTF-8 bytes, Unicode code points and UTF-16 units with a real byte limit.",
+    "art": "byte-gauge.webp",
+    "tag": "recoil-byte-gauge"
+  },
+  {
+    "slug": "recoil-preference-fold",
+    "title": "Preference Fold",
+    "category": "Actions",
+    "description": "Edit isolated local grid and guide preferences in a native dialog; apply, cancel or Escape.",
+    "art": "preference-fold.webp",
+    "tag": "recoil-preference-fold"
   }
 ];
