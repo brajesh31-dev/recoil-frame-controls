@@ -10,3 +10,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-backdraft-tabs`: value sketch/ink/finish.
 - `recoil-dust-progress`: value 0–100, visualPosition.
 - `recoil-spark-rating`: value 0–5.
+
+- `recoil-ribbon-toast`: message string, value boolean.
+- `recoil-aura-tip`: message string, read-only open value.
+- `recoil-crater-intake`: read-only array of selected file metadata.
