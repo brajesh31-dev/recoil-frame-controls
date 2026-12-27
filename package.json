@@ -45,7 +45,10 @@
     "./recoil-chip-budget": "./controls/recoil-chip-budget.js",
     "./recoil-interval-timer": "./controls/recoil-interval-timer.js",
     "./recoil-index-filter": "./controls/recoil-index-filter.js",
-    "./recoil-range-plumes": "./controls/recoil-range-plumes.js"
+    "./recoil-range-plumes": "./controls/recoil-range-plumes.js",
+    "./recoil-tag-fan": "./controls/recoil-tag-fan.js",
+    "./recoil-date-span": "./controls/recoil-date-span.js",
+    "./recoil-coin-total": "./controls/recoil-coin-total.js"
   },
   "files": [
     "controls",
