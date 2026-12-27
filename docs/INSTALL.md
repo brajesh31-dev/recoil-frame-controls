@@ -80,4 +80,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Format Reel | `npm i @brajesh31-dev/recoil-format-reel` |
 | Mode Shutter | `npm i @brajesh31-dev/recoil-mode-shutter` |
 | Frame Validation | `npm i @brajesh31-dev/recoil-frame-validation` |
+| Panel Seam | `npm i @brajesh31-dev/recoil-panel-seam` |
+| Ratio Gear | `npm i @brajesh31-dev/recoil-ratio-gear` |
+| Word Seeker | `npm i @brajesh31-dev/recoil-word-seeker` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
