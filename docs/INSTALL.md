@@ -41,4 +41,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Interval Timer | `npm i @brajesh31-dev/recoil-interval-timer` |
 | Index Filter | `npm i @brajesh31-dev/recoil-index-filter` |
 | Range Plumes | `npm i @brajesh31-dev/recoil-range-plumes` |
+| Tag Fan | `npm i @brajesh31-dev/recoil-tag-fan` |
+| Date Span | `npm i @brajesh31-dev/recoil-date-span` |
+| Coin Total | `npm i @brajesh31-dev/recoil-coin-total` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
