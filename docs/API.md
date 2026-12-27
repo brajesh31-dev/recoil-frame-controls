@@ -42,3 +42,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-calendar-leaf`: value ISO date, min and max ISO date.
 - `recoil-pigment-mixer`: value hex, hsl array, contrast number.
 - `recoil-chip-budget`: read-only allocation object, free count.
+
+- `recoil-interval-timer`: duration seconds 1–120, read-only timer state object.
+- `recoil-index-filter`: read-only selected ID value and filtered matches.
+- `recoil-range-plumes`: value array lower and upper integers 0–100.
