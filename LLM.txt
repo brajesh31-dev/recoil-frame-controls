@@ -1,0 +1,1 @@
+Recoil Frame Controls. Original self-contained custom elements in controls/. See catalog.js for the implemented count and full demos. Each control is form-associated when it has a value; no runtime dependency. See docs/API.md, docs/MOTION.md and docs/INSTALL.md.
