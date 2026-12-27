@@ -50,4 +50,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Step Impact | `npm i @brajesh31-dev/recoil-step-impact` |
 | Email Fold | `npm i @brajesh31-dev/recoil-email-fold` |
 | Weekly Petals | `npm i @brajesh31-dev/recoil-weekly-petals` |
+| Reading Brush | `npm i @brajesh31-dev/recoil-reading-brush` |
+| Type Scale | `npm i @brajesh31-dev/recoil-type-scale` |
+| Bookmark Pennants | `npm i @brajesh31-dev/recoil-bookmark-pennants` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
