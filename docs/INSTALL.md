@@ -95,4 +95,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Mirror Cel | `npm i @brajesh31-dev/recoil-mirror-cel` |
 | Repeat Date | `npm i @brajesh31-dev/recoil-repeat-date` |
 | Alpha Ink | `npm i @brajesh31-dev/recoil-alpha-ink` |
+| Frame Snap | `npm i @brajesh31-dev/recoil-frame-snap` |
+| Legend Ink | `npm i @brajesh31-dev/recoil-legend-ink` |
+| Delta Blade | `npm i @brajesh31-dev/recoil-delta-blade` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
