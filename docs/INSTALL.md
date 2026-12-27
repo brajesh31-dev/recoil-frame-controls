@@ -62,4 +62,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | History Cels | `npm i @brajesh31-dev/recoil-history-cels` |
 | Query Ribbons | `npm i @brajesh31-dev/recoil-query-ribbons` |
 | Practice Shield | `npm i @brajesh31-dev/recoil-practice-shield` |
+| Capacity Cels | `npm i @brajesh31-dev/recoil-capacity-cels` |
+| Share Seam | `npm i @brajesh31-dev/recoil-share-seam` |
+| Graph Impacts | `npm i @brajesh31-dev/recoil-graph-impacts` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
