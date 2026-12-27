@@ -122,3 +122,9 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-frame-snap`: raw,step,snapped.
 - `recoil-legend-ink`: visible ordered series,total.
 - `recoil-delta-blade`: base,current,delta,percent or null.
+
+- `recoil-anchor-grid`: anchor,x,y.
+- `recoil-local-vault`: density,accent; optional storage-key attribute.
+- `recoil-schema-check`: validated name,frames,reviewed or null.
+- `recoil-format-proof`: format,text.
+- `recoil-final-impact`: confirmed sequence,finish or null; stage.
