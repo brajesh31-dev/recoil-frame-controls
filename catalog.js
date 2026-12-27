@@ -23,5 +23,29 @@ export const ITEMS=[
     "description": "Native numeric range with a velocity-dependent elongated brush wake and live magnetic brake.",
     "art": "rail-trail.webp",
     "tag": "recoil-drift-rail"
+  },
+  {
+    "slug": "recoil-feather-check",
+    "title": "Feather Check",
+    "category": "Switches",
+    "description": "Native required-capable checkbox whose ink stroke draws and retracts, with distinct slashing animation.",
+    "art": "feather-cut.webp",
+    "tag": "recoil-feather-check"
+  },
+  {
+    "slug": "recoil-orbit-radio",
+    "title": "Orbit Radio",
+    "category": "Switches",
+    "description": "Three genuine radio choices with a single moving orbit dot and directional landing ring.",
+    "art": "orbit-pop.webp",
+    "tag": "recoil-orbit-radio"
+  },
+  {
+    "slug": "recoil-ink-field",
+    "title": "Ink Field",
+    "category": "Fields",
+    "description": "Native bounded text entry with caret-local flecks on real edits, clear and required validation.",
+    "art": "caret-flecks.webp",
+    "tag": "recoil-ink-field"
   }
 ];
