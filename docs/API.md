@@ -18,3 +18,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-command-cut`: string value, local command state.
 - `recoil-signal-aura`: value ready/listening/thinking/working/asking/done/stuck.
 - `recoil-fold-select`: value pencil/ink/color.
+
+- `recoil-liquid-refresh`: value count, pull, busy, refreshHandler callback, refresh event.
+- `recoil-wind-deck`: value index 0–3; title.
+- `recoil-echo-stepper`: value integer 0–50.
