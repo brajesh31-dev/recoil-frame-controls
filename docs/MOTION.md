@@ -171,3 +171,12 @@ A physical split seam moves with the actual native slider, retracting in either 
 
 ## Graph Impacts
 Actual bar height stretches and settles with separately authored impact cap, reverses on decreasing data, and remains static during reduced motion.
+
+## Crop Cel
+The direct crop frame and darkened outer image follow actual region values; crop export uses the original pixel image.
+
+## Time Track
+The illuminated time band moves to the actual native endpoints and wraps at midnight.
+
+## CSV Frames
+Film strips advance only on successful parsing; invalid text never executes and does not show stale table rows.
