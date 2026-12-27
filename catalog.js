@@ -489,9 +489,10 @@ export const ITEMS=[
     "slug": "recoil-crop-cel",
     "title": "Crop Cel",
     "category": "Data",
-    "description": "Crop the included original action cel and save actual PNG pixels locally.",
+    "description": "Drag or resize the local crop window, then save actual PNG pixels.",
     "art": "crop-cel.webp",
-    "tag": "recoil-crop-cel"
+    "tag": "recoil-crop-cel",
+    "version": 2
   },
   {
     "slug": "recoil-time-track",
