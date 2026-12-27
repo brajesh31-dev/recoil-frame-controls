@@ -18,3 +18,12 @@ The dust front follows actual progress via an interruptible spring, opacity from
 
 ## Spark Rating
 Changed stars alone receive chained sequential glints; clear makes them contract from the right, and interruption cancels previous effects.
+
+## Ribbon Toast
+The card itself sweeps in and physically folds out; an original ribbon trails arrival. Undo shows the same caller text, and rapid changes cancel old animations.
+
+## Aura Tip
+Bubble rises from its own help button with a fast squash and follow-through; close retracts. Accessibility state and Escape are independent of visual transition.
+
+## Crater Intake
+Actual accepted local file produces a drop/floor-contact with independent ground slab artwork. Rejected file triggers text error only, not a success hit.
