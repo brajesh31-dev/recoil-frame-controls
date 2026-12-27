@@ -86,3 +86,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-contrast-split`: fg,bg,ratio,aa,aaa,large.
 - `recoil-chord-cel`: captured key string or empty.
 - `recoil-impact-point`: x,y integer positions from 0–100.
+
+- `recoil-selection-cut`: current text value; selected range is native.
+- `recoil-ink-compare`: reveal setter and numeric value 0–100.
+- `recoil-deadline-drum`: reference,deadline,days or null.
