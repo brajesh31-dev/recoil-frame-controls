@@ -69,7 +69,10 @@
     "./recoil-practice-shield": "./controls/recoil-practice-shield.js",
     "./recoil-capacity-cels": "./controls/recoil-capacity-cels.js",
     "./recoil-share-seam": "./controls/recoil-share-seam.js",
-    "./recoil-graph-impacts": "./controls/recoil-graph-impacts.js"
+    "./recoil-graph-impacts": "./controls/recoil-graph-impacts.js",
+    "./recoil-crop-cel": "./controls/recoil-crop-cel.js",
+    "./recoil-time-track": "./controls/recoil-time-track.js",
+    "./recoil-csv-frames": "./controls/recoil-csv-frames.js"
   },
   "files": [
     "controls",
