@@ -1,0 +1,41 @@
+{
+  "name": "@brajesh31-dev/recoil-frame-controls",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original anime-action controls with independently authored motion",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/recoil-frame-controls.git"
+  },
+  "exports": {
+    "./recoil-comet-latch": "./controls/recoil-comet-latch.js",
+    "./recoil-strike-plate": "./controls/recoil-strike-plate.js",
+    "./recoil-drift-rail": "./controls/recoil-drift-rail.js"
+  },
+  "files": [
+    "controls",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "docs",
+    "index.html",
+    "demo.html",
+    "gallery.css",
+    "gallery.js",
+    "catalog.js",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "LLM.txt"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:local": "node scripts/pack-local.mjs",
+    "verify:install": "node scripts/verify-install.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}
