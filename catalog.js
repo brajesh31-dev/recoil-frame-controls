@@ -249,7 +249,8 @@ export const ITEMS=[
     "category": "Fields",
     "description": "Real bounded native date selection with civil-day next/previous and calendar leaf animation.",
     "art": "calendar-leaf.webp",
-    "tag": "recoil-calendar-leaf"
+    "tag": "recoil-calendar-leaf",
+    "version": 2
   },
   {
     "slug": "recoil-pigment-mixer",
@@ -266,5 +267,29 @@ export const ITEMS=[
     "description": "Six conserved units allocated between three categories with bounded native controls.",
     "art": "allocation-chips.webp",
     "tag": "recoil-chip-budget"
+  },
+  {
+    "slug": "recoil-interval-timer",
+    "title": "Interval Timer",
+    "category": "Data",
+    "description": "Actual monotonic duration countdown with start, pause, resume and reset.",
+    "art": "timer-arc.webp",
+    "tag": "recoil-interval-timer"
+  },
+  {
+    "slug": "recoil-index-filter",
+    "title": "Index Filter",
+    "category": "Data",
+    "description": "Local filtering and stable priority or name sorting with persistent actual selection.",
+    "art": "index-stack.webp",
+    "tag": "recoil-index-filter"
+  },
+  {
+    "slug": "recoil-range-plumes",
+    "title": "Range Plumes",
+    "category": "Fields",
+    "description": "Two native bounded endpoints with real ordered interval and linked visual span.",
+    "art": "range-plumes.webp",
+    "tag": "recoil-range-plumes"
   }
 ];
