@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Development status is tracked by the live gallery rather than an unverified final count.
+**Target:** 98 independent controls. Source implements 6; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -13,6 +13,17 @@ Original anime-action interface controls for real applications: ordinary at rest
 ## Quick start
 
 Download one control file from its full demo, import via a module script, then place its custom element in a form. The real native state remains usable with keyboard, touch and pointer. Audio effects are optional and disabled initially.
+
+## Components
+
+| Control | Package |
+|---|---|
+| Comet Latch | `@brajesh31-dev/recoil-comet-latch` |
+| Strike Plate | `@brajesh31-dev/recoil-strike-plate` |
+| Drift Rail | `@brajesh31-dev/recoil-drift-rail` |
+| Feather Check | `@brajesh31-dev/recoil-feather-check` |
+| Orbit Radio | `@brajesh31-dev/recoil-orbit-radio` |
+| Ink Field | `@brajesh31-dev/recoil-ink-field` |
 
 ## Build and verification
 
