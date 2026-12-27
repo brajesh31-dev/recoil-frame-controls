@@ -207,3 +207,12 @@ A physical cel crosses the gap in the actual movement direction, focus remains o
 
 ## Lap Clock
 The counter runs from actual elapsed time, and the separate impact plate flashes only on real lap capture.
+
+## Format Reel
+The actual localized display rotates through the reel when the numeric formatting changes.
+
+## Mode Shutter
+A physical shutter moves across exactly three gated bays in both directions, preserving the native radio selection.
+
+## Frame Validation
+A validation seal compresses onto the real snapshot only when both fields pass; editing unlocks immediately.
