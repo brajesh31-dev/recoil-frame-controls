@@ -136,7 +136,7 @@ export const ITEMS=[
     "description": "Actual four-page selected deck, reversible direct drag and button alternatives.",
     "art": "deck-wind.webp",
     "tag": "recoil-wind-deck",
-    "version": 2
+    "version": 3
   },
   {
     "slug": "recoil-echo-stepper",
@@ -217,5 +217,29 @@ export const ITEMS=[
     "description": "Local notification list with actual unread count, toggle read, dismiss, restore and capacity.",
     "art": "notice-ribbons.webp",
     "tag": "recoil-notice-stack"
+  },
+  {
+    "slug": "recoil-curl-popover",
+    "title": "Curl Popover",
+    "category": "Navigation",
+    "description": "Real anchored swatch choices, native focus, Escape and outside focus dismissal.",
+    "art": "popover-curl.webp",
+    "tag": "recoil-curl-popover"
+  },
+  {
+    "slug": "recoil-rail-sort",
+    "title": "Rail Sort",
+    "category": "Data",
+    "description": "Actual local layer order with direct pointer drag and accessible up/down actions.",
+    "art": "sort-rails.webp",
+    "tag": "recoil-rail-sort"
+  },
+  {
+    "slug": "recoil-overdrive-dial",
+    "title": "Overdrive Dial",
+    "category": "Fields",
+    "description": "Native bounded 0\u2013100 range with genuine pointer angle rotation and keyboard access.",
+    "art": "overdrive-arc.webp",
+    "tag": "recoil-overdrive-dial"
   }
 ];
