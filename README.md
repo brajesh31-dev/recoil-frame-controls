@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 81; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 84; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -99,6 +99,9 @@ Download one control file from its full demo, import via a module script, then p
 | Slug Press | `@brajesh31-dev/recoil-slug-press` |
 | Month Wheel | `@brajesh31-dev/recoil-month-wheel` |
 | Column Fold | `@brajesh31-dev/recoil-column-fold` |
+| Aspect Lock | `@brajesh31-dev/recoil-aspect-lock` |
+| Byte Gauge | `@brajesh31-dev/recoil-byte-gauge` |
+| Preference Fold | `@brajesh31-dev/recoil-preference-fold` |
 
 ## Build and verification
 
