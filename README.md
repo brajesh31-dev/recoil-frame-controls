@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 63; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 66; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -81,6 +81,9 @@ Download one control file from its full demo, import via a module script, then p
 | Crop Cel | `@brajesh31-dev/recoil-crop-cel` |
 | Time Track | `@brajesh31-dev/recoil-time-track` |
 | CSV Frames | `@brajesh31-dev/recoil-csv-frames` |
+| Contrast Split | `@brajesh31-dev/recoil-contrast-split` |
+| Chord Cel | `@brajesh31-dev/recoil-chord-cel` |
+| Impact Point | `@brajesh31-dev/recoil-impact-point` |
 
 ## Build and verification
 
