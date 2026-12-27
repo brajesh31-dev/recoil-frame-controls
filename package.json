@@ -27,7 +27,10 @@
     "./recoil-fold-select": "./controls/recoil-fold-select.js",
     "./recoil-liquid-refresh": "./controls/recoil-liquid-refresh.js",
     "./recoil-wind-deck": "./controls/recoil-wind-deck.js",
-    "./recoil-echo-stepper": "./controls/recoil-echo-stepper.js"
+    "./recoil-echo-stepper": "./controls/recoil-echo-stepper.js",
+    "./recoil-flash-copy": "./controls/recoil-flash-copy.js",
+    "./recoil-fan-accordion": "./controls/recoil-fan-accordion.js",
+    "./recoil-afterimage-segments": "./controls/recoil-afterimage-segments.js"
   },
   "files": [
     "controls",
