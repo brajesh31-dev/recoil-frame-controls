@@ -62,3 +62,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-reading-brush`: read-only value object text/words/characters/seconds, text setter.
 - `recoil-type-scale`: value integer px 12–32.
 - `recoil-bookmark-pennants`: read-only array value.
+
+- `recoil-cel-zoom`: value object zoom/x/y.
+- `recoil-zone-orbits`: read-only utc/zone/local object.
+- `recoil-palette-chips`: value selected/color/colors object.
