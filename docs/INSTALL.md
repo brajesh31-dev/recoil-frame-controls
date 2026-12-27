@@ -86,4 +86,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Slug Press | `npm i @brajesh31-dev/recoil-slug-press` |
 | Month Wheel | `npm i @brajesh31-dev/recoil-month-wheel` |
 | Column Fold | `npm i @brajesh31-dev/recoil-column-fold` |
+| Aspect Lock | `npm i @brajesh31-dev/recoil-aspect-lock` |
+| Byte Gauge | `npm i @brajesh31-dev/recoil-byte-gauge` |
+| Preference Fold | `npm i @brajesh31-dev/recoil-preference-fold` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
