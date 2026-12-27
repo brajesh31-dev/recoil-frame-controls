@@ -58,3 +58,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-step-impact`: read-only object step/done/complete.
 - `recoil-email-fold`: value string, valid boolean.
 - `recoil-weekly-petals`: value ordered array Mon–Sun.
+
+- `recoil-reading-brush`: read-only value object text/words/characters/seconds, text setter.
+- `recoil-type-scale`: value integer px 12–32.
+- `recoil-bookmark-pennants`: read-only array value.
