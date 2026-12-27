@@ -315,5 +315,29 @@ export const ITEMS=[
     "description": "Real cent-accurate local unit price, quantity, tax and total calculator; no payment.",
     "art": "coin-slope.webp",
     "tag": "recoil-coin-total"
+  },
+  {
+    "slug": "recoil-check-sheets",
+    "title": "Check Sheets",
+    "category": "Switches",
+    "description": "Native multi-check selection, actual select-all and true indeterminate parent.",
+    "art": "check-sheets.webp",
+    "tag": "recoil-check-sheets"
+  },
+  {
+    "slug": "recoil-conversion-swap",
+    "title": "Conversion Swap",
+    "category": "Fields",
+    "description": "Actual reversible Celsius/Fahrenheit conversion with native input and swap.",
+    "art": "conversion-swaps.webp",
+    "tag": "recoil-conversion-swap"
+  },
+  {
+    "slug": "recoil-page-slide",
+    "title": "Page Slide",
+    "category": "Navigation",
+    "description": "Actual bounded page index with native direct entry, previous and next buttons.",
+    "art": "page-slides.webp",
+    "tag": "recoil-page-slide"
   }
 ];
