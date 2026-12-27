@@ -2,7 +2,7 @@
 
 Original anime-action interface controls for real applications: ordinary at rest, expressive on contact. Every control is a standalone HTML custom element with its own CSS, motion and artwork. No runtime dependencies.
 
-**Target:** 98 independent controls. Source implements 18; browser and release status are verified separately.
+**Target:** 98 independent controls. Source implements 21; browser and release status are verified separately.
 
 - [Live interactive gallery](https://brajesh31-dev.github.io/recoil-frame-controls/)
 - [Installation](docs/INSTALL.md)
@@ -36,6 +36,9 @@ Download one control file from its full demo, import via a module script, then p
 | Liquid Refresh | `@brajesh31-dev/recoil-liquid-refresh` |
 | Wind Deck | `@brajesh31-dev/recoil-wind-deck` |
 | Echo Stepper | `@brajesh31-dev/recoil-echo-stepper` |
+| Flash Copy | `@brajesh31-dev/recoil-flash-copy` |
+| Fan Accordion | `@brajesh31-dev/recoil-fan-accordion` |
+| Afterimage Segments | `@brajesh31-dev/recoil-afterimage-segments` |
 
 ## Build and verification
 
