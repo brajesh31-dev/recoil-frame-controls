@@ -631,6 +631,31 @@ export const ITEMS=[
     "category": "Fields",
     "description": "Search literal substrings and cycle through actual highlighted matches.",
     "art": "word-seeker.webp",
-    "tag": "recoil-word-seeker"
+    "tag": "recoil-word-seeker",
+    "version": 2
+  },
+  {
+    "slug": "recoil-slug-press",
+    "title": "Slug Press",
+    "category": "Fields",
+    "description": "Normalize a real title to an ASCII identifier, including accents and punctuation.",
+    "art": "slug-press.webp",
+    "tag": "recoil-slug-press"
+  },
+  {
+    "slug": "recoil-month-wheel",
+    "title": "Month Wheel",
+    "category": "Fields",
+    "description": "Select a civil month or step it forward and backward, with actual quarter and day count.",
+    "art": "month-wheel.webp",
+    "tag": "recoil-month-wheel"
+  },
+  {
+    "slug": "recoil-column-fold",
+    "title": "Column Fold",
+    "category": "Data",
+    "description": "Show or hide actual semantic table columns while retaining one visible column.",
+    "art": "column-fold.webp",
+    "tag": "recoil-column-fold"
   }
 ];
