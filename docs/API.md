@@ -106,3 +106,7 @@ All controls use standard Custom Elements, use native semantic input/button elem
 - `recoil-slug-press`: normalized local identifier.
 - `recoil-month-wheel`: month,quarter,days.
 - `recoil-column-fold`: ordered visible columns array.
+
+- `recoil-aspect-lock`: width,height,locked.
+- `recoil-byte-gauge`: bytes,points,units,valid.
+- `recoil-preference-fold`: committed grid and guides flags.
