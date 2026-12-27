@@ -9,3 +9,12 @@ The selected dot detaches and flies along a lifted arc toward the actual selecte
 
 ## Ink Field
 Each actual caret edit places a short controlled fleck burst at the measured text caret; deletion reverses its direction.
+
+## Backdraft Tabs
+Marker samples its current visible position before each transition, lifts and skews in travel direction, then braces against the selected panel; rapidly reversing starts from that position.
+
+## Dust Progress
+The dust front follows actual progress via an interruptible spring, opacity from speed, with extra completion dust only when progress reaches 100.
+
+## Spark Rating
+Changed stars alone receive chained sequential glints; clear makes them contract from the right, and interruption cancels previous effects.
