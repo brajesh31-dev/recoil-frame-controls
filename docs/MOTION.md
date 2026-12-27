@@ -153,3 +153,12 @@ An original downward paper fan animates when a real browser download is initiate
 
 ## Parser Braces
 An original matching-braces accent contracts only after valid parsing or formatting. Invalid text never emits success and native form validity reports failure.
+
+## History Cels
+A directional cel-strip sweep accompanies genuine history navigation; a new commit after undo drops the abandoned branch.
+
+## Query Ribbons
+A diagonal ribbon feeds through the bounded spool when real encoded query changes.
+
+## Practice Shield
+Only the plates whose actual rule changes rise or retract with staggered reversible motion.
