@@ -560,5 +560,29 @@ export const ITEMS=[
     "description": "Calculate a signed civil-day distance between explicit reference and deadline dates.",
     "art": "deadline-drum.webp",
     "tag": "recoil-deadline-drum"
+  },
+  {
+    "slug": "recoil-type-alignment",
+    "title": "Type Alignment",
+    "category": "Fields",
+    "description": "Apply real text alignment to the live typography preview using a native choice.",
+    "art": "type-alignment.webp",
+    "tag": "recoil-type-alignment"
+  },
+  {
+    "slug": "recoil-cel-transfer",
+    "title": "Cel Transfer",
+    "category": "Selection",
+    "description": "Move unique animation-layer entries between two real local lists and reverse each selection.",
+    "art": "cel-transfer.webp",
+    "tag": "recoil-cel-transfer"
+  },
+  {
+    "slug": "recoil-lap-clock",
+    "title": "Lap Clock",
+    "category": "Data",
+    "description": "Measure elapsed monotonic time, pause/resume, and record six genuine lap snapshots.",
+    "art": "lap-clock.webp",
+    "tag": "recoil-lap-clock"
   }
 ];
