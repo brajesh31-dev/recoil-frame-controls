@@ -47,5 +47,29 @@ export const ITEMS=[
     "description": "Native bounded text entry with caret-local flecks on real edits, clear and required validation.",
     "art": "caret-flecks.webp",
     "tag": "recoil-ink-field"
+  },
+  {
+    "slug": "recoil-backdraft-tabs",
+    "title": "Backdraft Tabs",
+    "category": "Navigation",
+    "description": "Real accessible tabs with directional lifted flying tab, brush wake and actual panel changes.",
+    "art": "tab-backdraft.webp",
+    "tag": "recoil-backdraft-tabs"
+  },
+  {
+    "slug": "recoil-dust-progress",
+    "title": "Dust Progress",
+    "category": "Progress",
+    "description": "Native supplied progress with an advancing or retreating contact dust cloud and actual completion mark.",
+    "art": "progress-dust.webp",
+    "tag": "recoil-dust-progress"
+  },
+  {
+    "slug": "recoil-spark-rating",
+    "title": "Spark Rating",
+    "category": "Switches",
+    "description": "Five real native star choices with ordered independent contact glints and clear/reverse.",
+    "art": "star-glint.webp",
+    "tag": "recoil-spark-rating"
   }
 ];
