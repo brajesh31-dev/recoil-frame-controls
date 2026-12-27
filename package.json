@@ -42,7 +42,10 @@
     "./recoil-overdrive-dial": "./controls/recoil-overdrive-dial.js",
     "./recoil-calendar-leaf": "./controls/recoil-calendar-leaf.js",
     "./recoil-pigment-mixer": "./controls/recoil-pigment-mixer.js",
-    "./recoil-chip-budget": "./controls/recoil-chip-budget.js"
+    "./recoil-chip-budget": "./controls/recoil-chip-budget.js",
+    "./recoil-interval-timer": "./controls/recoil-interval-timer.js",
+    "./recoil-index-filter": "./controls/recoil-index-filter.js",
+    "./recoil-range-plumes": "./controls/recoil-range-plumes.js"
   },
   "files": [
     "controls",
