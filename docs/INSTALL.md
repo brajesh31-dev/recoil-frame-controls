@@ -38,4 +38,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Calendar Leaf | `npm i @brajesh31-dev/recoil-calendar-leaf` |
 | Pigment Mixer | `npm i @brajesh31-dev/recoil-pigment-mixer` |
 | Chip Budget | `npm i @brajesh31-dev/recoil-chip-budget` |
+| Interval Timer | `npm i @brajesh31-dev/recoil-interval-timer` |
+| Index Filter | `npm i @brajesh31-dev/recoil-index-filter` |
+| Range Plumes | `npm i @brajesh31-dev/recoil-range-plumes` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
