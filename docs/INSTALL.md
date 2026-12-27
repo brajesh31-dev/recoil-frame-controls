@@ -32,4 +32,7 @@ Each demo provides its one-file module. Import that file, use its tag from catal
 | Charge Hold | `npm i @brajesh31-dev/recoil-charge-hold` |
 | Pulse Rating | `npm i @brajesh31-dev/recoil-pulse-rating` |
 | Notice Stack | `npm i @brajesh31-dev/recoil-notice-stack` |
+| Curl Popover | `npm i @brajesh31-dev/recoil-curl-popover` |
+| Rail Sort | `npm i @brajesh31-dev/recoil-rail-sort` |
+| Overdrive Dial | `npm i @brajesh31-dev/recoil-overdrive-dial` |
 | Full kit | `npm i @brajesh31-dev/recoil-frame-controls` |
