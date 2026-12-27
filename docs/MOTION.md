@@ -63,3 +63,12 @@ Only the affected cell compresses and rebounds as an actual digit changes. Compl
 
 ## Review Stamp
 The original stamp appears only after a real explicit dialog confirmation. Revoke contracts the mark and restores pending state; cancel produces no approval effect.
+
+## Charge Hold
+A real hold advances the charge bar and radially expanding contact motif. Early release and blur cancel and restore empty state; completed charge gets an original outward recoil.
+
+## Pulse Rating
+Only the changed bars compress and rebound in directional sequence, making the transition distinct from the star rating. Stepped original ladder art follows the rating change.
+
+## Notice Stack
+Add and restore shift the real list and ignite opposite-direction original layered ribbon accents. Dismiss and read state remain independent, with an exact restoration position.
